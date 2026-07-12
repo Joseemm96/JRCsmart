@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "node scripts/build-cloudflare.js",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name smart-jrc"
+  }
+}

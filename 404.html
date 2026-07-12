@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página no encontrada — Smart JRC Financial Group</title>
+<meta name="description" content="La página que buscas no está disponible. Vuelve al inicio o inicia tu diagnóstico patrimonial gratuito con Smart JRC Financial Group.">
+<meta name="robots" content="noindex, follow">
+
+<meta property="og:title" content="Página no encontrada — Smart JRC Financial Group">
+<meta property="og:description" content="Vuelve al inicio o inicia tu diagnóstico patrimonial gratuito.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jrcsmartfinancial.com/404.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/index.css?v=logo-navbar-20260627">
+</head>
+<body class="not-found-page">
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand">
+      <img class="brand-logo" src="logo/JRC-logo.webp" alt="Smart JRC Financial Group">
+    </a>
+    <div class="nav-links">
+      <a href="index.html#servicios" class="nav-link">Servicios</a>
+      <a href="index.html#productos" class="nav-link">Productos</a>
+      <a href="index.html#nosotros" class="nav-link">Nosotros</a>
+      <a href="index.html#blog" class="nav-link">Recursos</a>
+      <a href="diagnostico.html#nichos" class="nav-cta">Diagnóstico Gratuito</a>
+    </div>
+    <button class="menu-btn" aria-label="Menú">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main class="not-found">
+  <div class="wrap not-found-grid">
+    <section class="not-found-copy">
+      <div class="hero-eyebrow fade-up">Smart JRC Financial Group · Error 404</div>
+      <h1 class="fade-up delay-05">Esta ruta no tiene una <span class="accent">estructura activa</span>.</h1>
+      <p class="hero-sub fade-up delay-10">
+        La página que buscas pudo moverse, vencer o no existir. Podemos llevarte de vuelta a una ruta segura para continuar.
+      </p>
+      <div class="hero-ctas fade-up delay-15">
+        <a href="index.html" class="btn btn-primary">
+          Volver al inicio
+          <span class="arrow">→</span>
+        </a>
+        <a href="diagnostico.html#nichos" class="btn btn-ghost">Iniciar diagnóstico</a>
+      </div>
+    </section>
+
+    <aside class="not-found-panel fade-up delay-20" aria-label="Opciones recomendadas">
+      <div class="not-found-code">404</div>
+      <div class="not-found-card">
+        <span>Ruta recomendada</span>
+        <h2>Diagnóstico Patrimonial Gratuito</h2>
+        <p>Identifica tus vulnerabilidades y recibe una orientación inicial para proteger tu estructura financiera.</p>
+        <a href="diagnostico.html#nichos" class="prod-cta">
+          Empezar ahora <span class="arrow">→</span>
+        </a>
+      </div>
+      <div class="not-found-links">
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#productos">Productos</a>
+        <a href="index.html#blog">Recursos</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer not-found-footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <div>© 2026 Smart JRC Financial Group · Todos los derechos reservados</div>
+      <div>Asesoría confidencial · Marco regulatorio EE.UU.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('in');
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:.12});
+
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+document.querySelectorAll('.not-found .fade-up').forEach(el=>el.classList.add('in'));
+</script>
+
+</body>
+</html>

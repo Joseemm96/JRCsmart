@@ -1,0 +1,163 @@
+<!-- Instagram feed snippet -->
+<style>
+/* ─── INSTAGRAM FEED ──────────────────── */
+.instagram-feed{
+  padding:96px 0;
+  background:linear-gradient(180deg,var(--paper) 0%,var(--white) 100%);
+  border-top:1px solid var(--bdr);
+}
+.instagram-head{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
+  margin-bottom:36px;
+}
+.instagram-head h2{max-width:640px;margin:0}
+.instagram-head h2 em{color:var(--teal);font-style:italic}
+.instagram-link{
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--navy);font-weight:700;text-decoration:none;
+  border:1px solid var(--bdr-dk);border-radius:var(--r-pill);
+  padding:10px 16px;background:var(--white);
+  transition:all .2s var(--ez);
+  white-space:nowrap;
+}
+.instagram-link:hover{border-color:var(--navy);transform:translateY(-1px);box-shadow:var(--shd-sm)}
+.instagram-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start;
+}
+.instagram-card{
+  position:relative;display:block;
+  background:var(--ink);border:1px solid var(--bdr);
+  border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--shd-sm);
+  text-decoration:none;color:#fff;
+  aspect-ratio:9/13;
+  transition:transform .25s var(--ez),box-shadow .25s var(--ez),border-color .2s var(--ez);
+}
+.instagram-card:hover{transform:translateY(-4px);box-shadow:var(--shd-lg);border-color:var(--bdr-dk)}
+.instagram-card.is-hidden{display:none}
+.instagram-card img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  filter:saturate(.92) contrast(.96);
+  transition:transform .45s var(--ez);
+}
+.instagram-card:hover img{transform:scale(1.045)}
+.instagram-card::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(14,21,48,.08) 0%,rgba(14,21,48,.25) 42%,rgba(14,21,48,.78) 100%);
+  pointer-events:none;
+}
+.instagram-play{
+  position:absolute;left:50%;top:44%;z-index:1;
+  width:58px;height:58px;border-radius:50%;
+  transform:translate(-50%,-50%);
+  background:rgba(255,255,255,.94);
+  display:grid;place-items:center;
+  box-shadow:0 10px 28px rgba(0,0,0,.24);
+}
+.instagram-play::before{
+  content:'';width:0;height:0;margin-left:4px;
+  border-left:17px solid var(--navy);
+  border-top:11px solid transparent;
+  border-bottom:11px solid transparent;
+}
+.instagram-caption{
+  position:absolute;left:18px;right:18px;bottom:18px;z-index:1;
+}
+.instagram-caption span{
+  display:inline-block;font-size:10px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.14em;
+  color:var(--teal-lt);margin-bottom:8px;
+}
+.instagram-caption strong{
+  display:block;font-family:'Cormorant Garamond',serif;
+  font-size:22px;line-height:1.15;font-weight:600;
+  color:#fff;
+}
+.instagram-caption small{
+  display:block;margin-top:8px;
+  color:rgba(255,255,255,.78);font-size:12px;font-weight:600;
+}
+.instagram-actions{text-align:center;margin-top:32px}
+.instagram-load{
+  background:var(--ink);color:#fff;border:none;
+  padding:13px 24px;border-radius:var(--r-sm);
+  font-family:'Inter',sans-serif;font-size:14px;font-weight:700;
+  cursor:pointer;transition:all .2s var(--ez);
+}
+.instagram-load:hover{transform:translateY(-1px);box-shadow:var(--shd)}
+.instagram-load.is-hidden{display:none}
+@media (max-width:980px){
+  .instagram-head{flex-direction:column;align-items:flex-start}
+  .instagram-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .instagram-feed{padding:72px 0}
+  .instagram-grid{grid-template-columns:1fr}
+  .instagram-link{width:100%;justify-content:center}
+}
+</style>
+
+<!-- ═══ INSTAGRAM FEED ═══ -->
+<section class="instagram-feed" id="instagram">
+  <div class="wrap">
+    <div class="instagram-head">
+      <div>
+        <span class="sec-eyebrow">Videos y reels</span>
+        <h2>Síguenos en Instagram <em>@jrcsmartinsurancegroup</em></h2>
+      </div>
+      <a class="instagram-link" href="https://www.instagram.com/jrcsmartinsurancegroup/" target="_blank" rel="noopener">
+        Ver perfil en Instagram
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="instagram-grid" id="instagramGrid">
+      <a class="instagram-card" href="https://www.instagram.com/p/DF5EuNlOBIr/" target="_blank" rel="noopener">
+        <img src="photos/productos/proteger-familia.jpg" alt="Video de Instagram sobre protección familiar" loading="lazy">
+        <span class="instagram-play"></span>
+        <span class="instagram-caption"><span>Instagram</span><strong>Protección familiar inteligente</strong><small>Ver video →</small></span>
+      </a>
+      <a class="instagram-card" href="https://www.instagram.com/p/DF-QsTyu07s/" target="_blank" rel="noopener">
+        <img src="photos/productos/ventaja-fiscal.jpg" alt="Video de Instagram sobre estrategia fiscal" loading="lazy">
+        <span class="instagram-play"></span>
+        <span class="instagram-caption"><span>Instagram</span><strong>Estrategia con ventaja fiscal</strong><small>Ver video →</small></span>
+      </a>
+      <a class="instagram-card" href="https://www.instagram.com/p/DF5EuNlOBIr/" target="_blank" rel="noopener">
+        <img src="photos/productos/retiro-sin-impuestos.jpg" alt="Video de Instagram sobre retiro financiero" loading="lazy">
+        <span class="instagram-play"></span>
+        <span class="instagram-caption"><span>Instagram</span><strong>Retiro con más control</strong><small>Ver video →</small></span>
+      </a>
+      <a class="instagram-card" href="https://www.instagram.com/p/DFm--jaOtGi/" target="_blank" rel="noopener">
+        <img src="photos/productos/propio-banco.jpg" alt="Video de Instagram sobre banco propio" loading="lazy">
+        <span class="instagram-play"></span>
+        <span class="instagram-caption"><span>Instagram</span><strong>Cash value y liquidez</strong><small>Ver video →</small></span>
+      </a>
+      <a class="instagram-card is-hidden" href="https://www.instagram.com/p/DFIKHjvuxAG/" target="_blank" rel="noopener">
+        <img src="photos/productos/ventaja-fiscal.jpg" alt="Video de Instagram sobre protección patrimonial" loading="lazy">
+        <span class="instagram-play"></span>
+        <span class="instagram-caption"><span>Instagram</span><strong>Protección patrimonial</strong><small>Ver video →</small></span>
+      </a>
+      <a class="instagram-card is-hidden" href="https://www.instagram.com/p/DFsZUjuuHNj/" target="_blank" rel="noopener">
+        <img src="photos/productos/proteger-familia.jpg" alt="Video de Instagram sobre diagnóstico financiero" loading="lazy">
+        <span class="instagram-play"></span>
+        <span class="instagram-caption"><span>Instagram</span><strong>Diagnóstico financiero</strong><small>Ver video →</small></span>
+      </a>
+    </div>
+
+    <div class="instagram-actions">
+      <button class="instagram-load" type="button" id="loadInstagramVideos">Cargar más videos</button>
+    </div>
+  </div>
+</section>
+
+<script>
+const loadInstagramVideos=document.getElementById('loadInstagramVideos');
+if(loadInstagramVideos){
+  loadInstagramVideos.addEventListener('click',()=>{
+    document.querySelectorAll('.instagram-card.is-hidden').forEach(card=>{
+      card.classList.remove('is-hidden');
+    });
+    loadInstagramVideos.classList.add('is-hidden');
+  });
+}
+</script>

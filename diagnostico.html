@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart JRC Financial Group — Diagnóstico Patrimonial Gratuito</title>
+<meta name="description" content="Descubre en 5 minutos cuán protegido está tu patrimonio. Diagnóstico gratuito y confidencial para profesionales, socios, familias y empresarios. Smart JRC Financial Group.">
+
+<!-- Open Graph para LinkedIn -->
+<meta property="og:title" content="¿Cuánto de lo que construiste en 20 años está realmente protegido?">
+<meta property="og:description" content="Diagnóstico patrimonial gratuito en 5 minutos. Identifica vulnerabilidades, recibe tu informe PDF personalizado y agenda consulta sin costo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jrcsmartfinancial.com">
+<meta property="og:image" content="https://jrcsmartfinancial.com/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Fuentes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- jsPDF para descarga del informe -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<link rel="stylesheet" href="css/diagnostico.css?v=mobile-menu-20260710">
+</head>
+<body>
+
+<!-- ═══════════════════ NAV ═══════════════════ -->
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand">
+      <img class="brand-logo" src="logo/JRC-logo.webp" alt="Smart JRC Financial Group">
+    </a>
+    <div class="nav-links" id="main-menu">
+      <a href="index.html#servicios" class="nav-link">Servicios</a>
+      <a href="index.html#productos" class="nav-link">Productos</a>
+      <a href="index.html#nosotros" class="nav-link">Nosotros</a>
+      <a href="index.html#blog" class="nav-link">Recursos</a>
+      <a href="#nichos" class="nav-cta">Diagnóstico Gratuito</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" aria-controls="main-menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero">
+  <div class="hero-deco">$</div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-eyebrow fade-up">Smart JRC Financial Group · Protección Patrimonial</div>
+      <h1 class="fade-up delay-1">Lo que construiste<br>en 20 años, puede perderse<br><em>en 24 horas.</em></h1>
+      <p class="hero-sub fade-up delay-2">
+        Una demanda. Un divorcio. Una enfermedad. La salida de un socio. Cuatro escenarios reales que cada año destruyen patrimonios construidos con décadas de esfuerzo.
+        <strong>Descubre en 5 minutos qué tan blindado está realmente el tuyo.</strong>
+      </p>
+      <div class="hero-ctas fade-up delay-3">
+        <button class="btn btn-pri" onclick="scrollTo2('nichos')">
+          Hacer mi diagnóstico gratuito →
+        </button>
+        <button class="btn btn-sec" onclick="openVideo()">
+          ▶ Ver video (2 min)
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hs-n">+500</div><div class="hs-l">Familias protegidas</div></div>
+        <div><div class="hs-n">$2B+</div><div class="hs-l">Activos estructurados</div></div>
+        <div><div class="hs-n">18</div><div class="hs-l">Años de experiencia</div></div>
+        <div><div class="hs-n">100%</div><div class="hs-l">Confidencial</div></div>
+      </div>
+    </div>
+    <div class="hero-video" onclick="openVideo()">
+      <div class="video-thumb">
+        <div class="play-btn"></div>
+        <div class="video-caption">
+          <span>Smart JRC · Video institucional</span><br>
+          ¿Cómo proteger lo que construiste?
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 4 NICHOS ═══════════════════ -->
+<section class="sec sec-paper" id="nichos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Áreas de especialidad</span>
+      <h2>¿Cuál es <em>tu</em> situación?</h2>
+      <div class="sec-rule"></div>
+      <p class="sec-lead">Cada perfil tiene riesgos y soluciones distintas. Selecciona el tuyo y comienza tu diagnóstico personalizado.</p>
+    </div>
+
+    <div class="nichos">
+      <div class="nicho nicho-a" onclick="startDiag('pro')">
+        <div class="nicho-ico">💼</div>
+        <div class="nicho-tag">Profesionales</div>
+        <h3>Médicos, Abogados &amp; Consultores</h3>
+        <p class="nicho-desc">Tu patrimonio personal está expuesto ante demandas profesionales. Sin separación legal, todo lo construido puede perderse en un litigio.</p>
+        <div class="nicho-cta">Empezar diagnóstico <span>→</span></div>
+      </div>
+      <div class="nicho nicho-b" onclick="startDiag('soc')">
+        <div class="nicho-ico">🤝</div>
+        <div class="nicho-tag">Socios</div>
+        <h3>Protección entre Socios Empresariales</h3>
+        <p class="nicho-desc">La muerte, incapacidad o salida de un socio puede destruir una empresa sin el protocolo correcto. Diseñamos el blindaje completo.</p>
+        <div class="nicho-cta">Empezar diagnóstico <span>→</span></div>
+      </div>
+      <div class="nicho nicho-c" onclick="startDiag('est')">
+        <div class="nicho-ico">🏛️</div>
+        <div class="nicho-tag">Estate Equalization</div>
+        <h3>Familias con Múltiples Herederos</h3>
+        <p class="nicho-desc">Empresa familiar, inmuebles y varios hijos. La distribución equitativa parece imposible. Existe una solución elegante y eficiente.</p>
+        <div class="nicho-cta">Empezar diagnóstico <span>→</span></div>
+      </div>
+      <div class="nicho nicho-d" onclick="startDiag('fam')">
+        <div class="nicho-ico">🛡️</div>
+        <div class="nicho-tag">Familias en Riesgo</div>
+        <h3>Protección ante Pérdidas Importantes</h3>
+        <p class="nicho-desc">Deudas críticas, quiebras, divorcios o enfermedades catastróficas. Estrategias para proteger el núcleo familiar ante estos eventos.</p>
+        <div class="nicho-cta">Empezar diagnóstico <span>→</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ DIAGNÓSTICO ═══════════════════ -->
+<section class="sec" id="diagnostico">
+  <div class="wrap-sm">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Diagnóstico Gratuito · 5 minutos</span>
+      <h2>Tu radiografía patrimonial<br><em>en 10 preguntas</em></h2>
+      <div class="sec-rule"></div>
+      <p class="sec-lead">Recibirás un informe PDF personalizado con tus vulnerabilidades, recomendaciones priorizadas y acceso opcional a una consulta sin costo.</p>
+    </div>
+
+    <!-- Selector de nicho (estado inicial) -->
+    <div class="diag-section" id="diag-selector">
+      <div class="diag-selector-center">
+        <p class="diag-selector-label">Selecciona tu perfil para comenzar:</p>
+        <div class="diag-profile-actions">
+          <button class="btn btn-pri diag-profile-btn" onclick="startDiag('pro')">💼 Profesionales</button>
+          <button class="btn btn-teal diag-profile-btn" onclick="startDiag('soc')">🤝 Socios</button>
+          <button class="btn btn-pri diag-profile-btn diag-profile-btn-teal" onclick="startDiag('est')">🏛️ Estate</button>
+          <button class="btn btn-pri diag-profile-btn diag-profile-btn-gold" onclick="startDiag('fam')">🛡️ Familias</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Diagnóstico activo (oculto al inicio) -->
+    <div class="diag-section hidden" id="diag-active">
+      <div class="diag-head">
+        <div>
+          <div class="diag-nicho-label" id="diag-nicho-label">Profesionales</div>
+          <h3 class="diag-title">Diagnóstico de Protección Patrimonial</h3>
+        </div>
+        <div class="diag-prog">
+          <span id="diag-prog-text">1 / 10</span>
+          <div class="diag-bar"><div class="diag-bar-fill" id="diag-bar-fill"></div></div>
+        </div>
+      </div>
+
+      <div class="diag-q" id="diag-q-container">
+        <div class="diag-q-num" id="diag-q-num">Pregunta 1</div>
+        <div class="diag-q-text" id="diag-q-text">—</div>
+        <div class="diag-q-hint" id="diag-q-hint">—</div>
+      </div>
+
+      <div class="diag-opts" id="diag-opts"></div>
+
+      <div class="diag-nav">
+        <button class="diag-prev" id="diag-prev" onclick="prevQ()">← Pregunta anterior</button>
+        <button class="btn btn-teal" id="diag-next" onclick="nextQ()" disabled>Siguiente pregunta →</button>
+      </div>
+    </div>
+
+    <!-- Resultados (oculto al inicio) -->
+    <div class="hidden" id="diag-results">
+      <div class="res-card">
+        <div class="res-score">
+          <div>
+            <div class="res-tag" id="res-tag">RIESGO</div>
+            <div class="res-num" id="res-num">0%</div>
+            <div class="res-score-label">Nivel de protección patrimonial</div>
+          </div>
+          <div class="res-msg" id="res-msg">—</div>
+        </div>
+        <div class="res-recs">
+          <h4>Recomendaciones prioritarias</h4>
+          <div id="res-recs-list"></div>
+        </div>
+      </div>
+
+      <!-- Estrategia de salida -->
+      <div class="strategy-card">
+        <div class="res-section">
+          <h4>Tu estrategia de salida personalizada</h4>
+        </div>
+        <div class="strategy-intro" id="strategy-intro">—</div>
+        <div class="timeline" id="strategy-timeline"></div>
+      </div>
+
+      <!-- Ventajas vs costo de no actuar -->
+      <div class="strategy-card">
+        <div class="res-section res-section-tight">
+          <h4>Lo que está en juego</h4>
+        </div>
+        <p class="cv-note">
+          Estos son los números reales para un perfil como el tuyo. Cifras estimadas con base en casos similares analizados por Smart JRC.
+        </p>
+        <div class="cv-grid">
+          <div class="cv-col cv-cost">
+            <h5>⚠️ Costo de no actuar</h5>
+            <div class="cv-num" id="cv-cost-num">—</div>
+            <div class="cv-num-label" id="cv-cost-label">Pérdida potencial estimada</div>
+            <div class="cv-list" id="cv-cost-list"></div>
+          </div>
+          <div class="cv-col cv-gain">
+            <h5>✓ Ventaja de implementar</h5>
+            <div class="cv-num" id="cv-gain-num">—</div>
+            <div class="cv-num-label" id="cv-gain-label">Valor protegido / generado</div>
+            <div class="cv-list" id="cv-gain-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="res-form">
+        <h3>Recibe tu informe completo + consulta gratuita</h3>
+        <p>Descarga el PDF detallado con todos los hallazgos y solicita una consulta confidencial sin costo con un especialista.</p>
+        <form id="lead-form" onsubmit="submitLead(event)">
+          <div class="form-row">
+            <input class="form-input" type="text" name="nombre" placeholder="Nombre completo *" required>
+            <input class="form-input" type="email" name="email" placeholder="Correo electrónico *" required>
+          </div>
+          <div class="form-row">
+            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp *" required>
+            <input class="form-input" type="text" name="ciudad" placeholder="Ciudad / País">
+          </div>
+          <input class="form-input form-input-full" type="text" name="profesion" placeholder="Profesión o actividad principal">
+          <label class="form-check">
+            <input type="checkbox" name="cita" value="si" checked>
+            <span>Sí, quiero agendar una <strong>consulta gratuita y confidencial</strong> con Smart JRC para revisar mis resultados.</span>
+          </label>
+          <label class="form-check">
+            <input type="checkbox" name="acepto" required>
+            <span>Acepto la política de privacidad. Mis datos serán tratados con confidencialidad y nunca se compartirán con terceros.</span>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-pri" type="submit">📥 Enviar y descargar mi informe PDF</button>
+            <button class="btn btn-sec" type="button" onclick="restartDiag()">Reiniciar diagnóstico</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Confirmación de envío -->
+    <div class="hidden" id="diag-thanks">
+      <div class="res-card center thank-card">
+        <div class="thank-icon">✅</div>
+        <h2 class="thank-title">Tu informe está en camino</h2>
+        <p class="thank-text">
+          Estamos descargando tu informe PDF. Un especialista de Smart JRC te contactará en menos de <strong>24 horas hábiles</strong> para coordinar tu consulta gratuita.
+        </p>
+        <div class="thank-actions">
+          <button class="btn btn-teal" onclick="downloadPDF()">📄 Descargar PDF ahora</button>
+          <a class="btn btn-sec" href="https://wa.me/000000000?text=Hola%20Smart%20JRC%2C%20acabo%20de%20completar%20el%20diagn%C3%B3stico" target="_blank">💬 Contactar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ POR QUÉ NOS ELIGEN ═══════════════════ -->
+<section class="sec sec-paper">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Por qué Smart JRC</span>
+      <h2>No vendemos productos.<br><em>Diseñamos arquitecturas patrimoniales.</em></h2>
+      <div class="sec-rule"></div>
+    </div>
+
+    <div class="prob-grid">
+      <div class="prob-card">
+        <div class="prob-num">01</div>
+        <h4>Confidencialidad total</h4>
+        <p>Todo análisis y estructura está protegido bajo secreto profesional. Tu información nunca se comparte con terceros, ni siquiera entre clientes.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-num">02</div>
+        <h4>100% legal y auditable</h4>
+        <p>Usamos únicamente instrumentos vigentes: fideicomisos, holdings, seguros institucionales, pactos societarios. Sin zonas grises ni esquemas dudosos.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-num">03</div>
+        <h4>Soluciones a la medida</h4>
+        <p>No existen plantillas. Cada cliente recibe una arquitectura diseñada específicamente para su situación, su familia y sus objetivos generacionales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ HOW IT WORKS ═══════════════════ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">El proceso</span>
+      <h2>Cuatro pasos hacia<br><em>tu blindaje patrimonial</em></h2>
+      <div class="sec-rule"></div>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-n">1</div>
+        <h4>Diagnóstico gratuito</h4>
+        <p>10 preguntas específicas para tu perfil. Recibes informe PDF con vulnerabilidades.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <h4>Consulta confidencial</h4>
+        <p>Sesión sin costo de 45 minutos para revisar resultados con un especialista.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <h4>Diseño a la medida</h4>
+        <p>Arquitectura patrimonial personalizada: legal, fiscal y patrimonial integrada.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">4</div>
+        <h4>Implementación &amp; revisión</h4>
+        <p>Ejecución y revisiones periódicas para mantener la estructura siempre vigente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ TESTIMONIALES ═══════════════════ -->
+<section class="sec sec-paper">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Lo que dicen nuestros clientes</span>
+      <h2>Resultados que <em>hablan por sí solos</em></h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="testi">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Smart JRC me mostró tres vulnerabilidades críticas que no había considerado en 16 años de carrera. El proceso fue profesional, discreto y los resultados superaron mis expectativas."</p>
+        <div class="testi-name">Dr. Carlos M.</div>
+        <div class="testi-role">Cirujano cardiovascular</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"La estrategia de Estate Equalization fue exactamente lo que necesitábamos: cada uno de nuestros cuatro hijos recibirá el mismo valor sin que tengamos que vender la empresa familiar."</p>
+        <div class="testi-name">Ing. Mauricio F.</div>
+        <div class="testi-role">Familia empresarial</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Pensábamos que teníamos todo cubierto con seguros. El diagnóstico nos enseñó las brechas reales. Hoy, mi sociedad tiene un protocolo claro y mi familia, paz mental."</p>
+        <div class="testi-name">Lic. Patricia R.</div>
+        <div class="testi-role">Socia fundadora · firma legal</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FINAL CTA ═══════════════════ -->
+<section class="final-cta">
+  <div class="wrap-sm">
+    <h2>Tu legado merece más que <em>buena suerte.</em></h2>
+    <p>El diagnóstico es gratuito y dura 5 minutos. Lo que descubras puede valer décadas de tranquilidad para ti y los tuyos.</p>
+    <button class="btn btn-teal final-cta-btn" onclick="scrollTo2('diagnostico')">
+      Comenzar mi diagnóstico ahora →
+    </button>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid foot">
+      <div>
+        <div class="brand foot-brand-logo">
+          <img class="brand-logo" src="logo/JRC-logo-footer.webp" alt="Smart JRC Financial Group">
+        </div>
+        <p>Consultoría especializada en protección patrimonial para profesionistas, empresarios y familias de alto valor en toda Latinoamérica y EE.UU.</p>
+        <div class="foot-soc">
+          <a href="https://www.linkedin.com/company/jrc-smart-financial-group" aria-label="LinkedIn">in</a>
+          <a href="https://instagram.com/jrcsmartinsurancegroup" aria-label="Instagram">IG</a>
+          <a href="https://facebook.com/jrcsmartinsurancegroup" aria-label="Facebook">f</a>
+        </div>
+      </div>
+      <div>
+        <h5>Soluciones</h5>
+        <a href="#nichos">Profesionales independientes</a>
+        <a href="#nichos">Socios empresariales</a>
+        <a href="#nichos">Estate Equalization</a>
+        <a href="#nichos">Protección familiar</a>
+      </div>
+      <div>
+        <h5>Recursos</h5>
+        <a href="#diagnostico">Diagnóstico gratuito</a>
+        <a href="#diagnostico">Agendar consulta</a>
+        <a href="#">Blog</a>
+        <a href="#">Casos de éxito</a>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <a href="mailto:jrcampos.s@gmail.com">jrcampos.s@gmail.com</a>
+        <a href="https://wa.me/000000000">WhatsApp</a>
+        <a href="https://jrcsmartfinancial.com">jrcsmartfinancial.com</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Smart JRC Financial Group · Todos los derechos reservados</div>
+      <div>Confidencialidad · Privacidad · Términos</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════ MODAL VIDEO ═══════════════════ -->
+<div class="modal" id="video-modal">
+  <div class="modal-body">
+    <button class="modal-close" onclick="closeVideo()">✕ Cerrar</button>
+    <iframe id="video-frame" src="" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- ═══════════════════ JAVASCRIPT ═══════════════════ -->
+<script>
+const nav=document.querySelector('.nav');
+const menuBtn=document.querySelector('.menu-btn');
+const navLinks=document.querySelector('.nav-links');
+
+function closeMobileMenu(){
+  if(!nav||!menuBtn)return;
+  nav.classList.remove('is-open');
+  menuBtn.setAttribute('aria-expanded','false');
+  menuBtn.setAttribute('aria-label','Abrir menú');
+}
+
+if(nav&&menuBtn&&navLinks){
+  menuBtn.addEventListener('click',()=>{
+    const isOpen=nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded',String(isOpen));
+    menuBtn.setAttribute('aria-label',isOpen?'Cerrar menú':'Abrir menú');
+  });
+
+  navLinks.querySelectorAll('a').forEach(link=>{
+    link.addEventListener('click',closeMobileMenu);
+  });
+
+  window.addEventListener('resize',()=>{
+    if(window.innerWidth>980)closeMobileMenu();
+  });
+}
+
+/* ── DATA del diagnóstico (reducido a 10 preguntas por nicho) ───── */
+const DIAG = {
+  pro:{
+    label:'Profesionales Independientes',
+    qs:[
+      {t:'¿Cómo está estructurada tu actividad profesional?',h:'Determina si hay separación legal entre tus activos personales y tu actividad.',
+       o:[{l:'A',t:'Tengo empresa constituida separada de mis activos personales',v:0},
+          {l:'B',t:'Tengo empresa pero mezclo gastos personales y profesionales',v:2},
+          {l:'C',t:'Ejerzo como persona física, todo a mi nombre personal',v:3}]},
+      {t:'¿Cuánto valen tus activos personales totales?',h:'Casa, vehículos, inversiones, cuentas, propiedades, ahorros.',
+       o:[{l:'A',t:'Menos de $100,000',v:0},{l:'B',t:'$100K – $500K',v:1},{l:'C',t:'$500K – $1.5M',v:2},{l:'D',t:'Más de $1.5 millones',v:3}]},
+      {t:'¿Tienes seguro de responsabilidad civil profesional vigente?',h:'Cobertura específica para demandas relacionadas con tu ejercicio.',
+       o:[{l:'A',t:'Sí, cobertura amplia y actualizada',v:0},
+          {l:'B',t:'Sí, pero no sé exactamente qué cubre',v:2},
+          {l:'C',t:'No tengo seguro de responsabilidad civil',v:3}]},
+      {t:'¿Tienes testamento actualizado en los últimos 3 años?',h:'Un testamento desactualizado puede ser tan problemático como no tenerlo.',
+       o:[{l:'A',t:'Sí, vigente y coordinado con mi estructura financiera',v:0},
+          {l:'B',t:'Tengo testamento pero tiene más de 3 años',v:2},
+          {l:'C',t:'No tengo testamento',v:3}]},
+      {t:'¿Tienes fideicomiso o figura para proteger tus activos?',h:'Un fideicomiso puede proteger activos de embargos y facilitar la transmisión.',
+       o:[{l:'A',t:'Sí, fideicomiso o estructura similar activa',v:0},
+          {l:'B',t:'Lo he considerado pero no implementado',v:2},
+          {l:'C',t:'No, nunca lo he considerado',v:3}]},
+      {t:'¿Cómo está organizada tu situación fiscal?',h:'Una estructura adecuada puede reducir tu carga tributaria entre 15% y 30%.',
+       o:[{l:'A',t:'Contador especializado, reviso estructura anualmente',v:0},
+          {l:'B',t:'Tengo contador pero no he revisado optimización',v:2},
+          {l:'C',t:'Declaro lo básico, sin estrategia fiscal',v:3}]},
+      {t:'¿Tus propiedades están protegidas ante un divorcio?',h:'Bajo sociedad conyugal, los bienes pueden dividirse automáticamente.',
+       o:[{l:'A',t:'Tengo capitulaciones o separación de bienes',v:0},
+          {l:'B',t:'Soy soltero/a o no aplica',v:1},
+          {l:'C',t:'Casado/a sin capitulaciones específicas',v:2}]},
+      {t:'¿Tienes poder notarial para caso de incapacidad?',h:'Permite que alguien tome decisiones si quedas incapacitado.',
+       o:[{l:'A',t:'Sí, poder notarial vigente',v:0},
+          {l:'B',t:'Lo he considerado pero no formalizado',v:2},
+          {l:'C',t:'No tengo poder notarial',v:3}]},
+      {t:'¿Tienes seguro de vida con estructura patrimonial?',h:'No solo cobertura de riesgo, sino herramienta de transmisión de riqueza.',
+       o:[{l:'A',t:'Sí, integrado al plan patrimonial',v:0},
+          {l:'B',t:'Tengo seguro básico sin integrar',v:1},
+          {l:'C',t:'No tengo seguro de vida activo',v:3}]},
+      {t:'¿Con qué urgencia quieres resolver estas vulnerabilidades?',h:'',
+       o:[{l:'A',t:'En los próximos 30 días',v:0},
+          {l:'B',t:'En 3-6 meses',v:0},
+          {l:'C',t:'Estoy evaluando',v:0}]}
+    ]
+  },
+  soc:{
+    label:'Socios Empresariales',
+    qs:[
+      {t:'¿Existe un pacto de socios formal y actualizado?',h:'Define qué pasa ante fallecimiento, incapacidad o salida.',
+       o:[{l:'A',t:'Sí, pacto vigente firmado ante notario',v:0},
+          {l:'B',t:'Acuerdo informal o desactualizado',v:2},
+          {l:'C',t:'No existe pacto de socios',v:3}]},
+      {t:'¿Qué pasaría si un socio falleciera mañana?',h:'Evalúa la preparación real de la empresa.',
+       o:[{l:'A',t:'Existe protocolo claro: herederos reciben valor sin entrar como socios',v:0},
+          {l:'B',t:'Sus herederos probablemente entrarían como socios',v:2},
+          {l:'C',t:'No hemos discutido este escenario',v:3}]},
+      {t:'¿Existe seguro de vida cruzado entre socios?',h:'Cada socio asegura la vida del otro para financiar la compra.',
+       o:[{l:'A',t:'Sí, seguro cruzado activo con monto adecuado',v:0},
+          {l:'B',t:'Conocemos el concepto sin implementar',v:2},
+          {l:'C',t:'No existe seguro societario',v:3}]},
+      {t:'¿Cómo está protegida la empresa ante divorcio de un socio?',h:'El cónyuge puede reclamar parte de las acciones.',
+       o:[{l:'A',t:'Participaciones en holding con capitulaciones',v:0},
+          {l:'B',t:'Separación de bienes sin estructura específica',v:1},
+          {l:'C',t:'Participaciones a nombre personal',v:3}]},
+      {t:'¿Existe metodología de valuación acordada?',h:'Sin metodología, cualquier compraventa de acciones genera conflicto.',
+       o:[{l:'A',t:'Sí, metodología establecida y aceptada',v:0},
+          {l:'B',t:'No, se decidiría en el momento',v:3}]},
+      {t:'¿Tienen plan de continuidad por incapacidad de un socio?',h:'Define quién opera y cómo se compensa al socio incapacitado.',
+       o:[{l:'A',t:'Sí, plan documentado con seguro de incapacidad',v:0},
+          {l:'B',t:'Hay ideas pero nada formal',v:2},
+          {l:'C',t:'No, sería improvisación total',v:3}]},
+      {t:'¿Hay separación entre patrimonio empresarial y personal?',h:'Mezclar ambos expone todo en cualquier crisis.',
+       o:[{l:'A',t:'Estructura clara: holding y patrimonio personal separados',v:0},
+          {l:'B',t:'Algunas garantías personales sobre deudas empresariales',v:2},
+          {l:'C',t:'Mi patrimonio respalda deudas de la empresa',v:3}]},
+      {t:'¿Las acciones tienen restricciones de transmisión?',h:'Evita que terceros entren a la empresa.',
+       o:[{l:'A',t:'Sí, derechos preferentes y restricciones claras',v:0},
+          {l:'B',t:'Estatutos básicos sin protecciones específicas',v:2},
+          {l:'C',t:'Cualquier socio puede vender libremente',v:3}]},
+      {t:'¿Tienen plan de salida o exit estratégico?',h:'Saber cuándo y cómo se desinvierte protege valor.',
+       o:[{l:'A',t:'Sí, horizonte y mecanismo definidos',v:0},
+          {l:'B',t:'Conversaciones informales',v:2},
+          {l:'C',t:'No hay plan de salida',v:3}]},
+      {t:'¿Con qué urgencia necesitan resolver esto?',h:'',
+       o:[{l:'A',t:'Próximos 30 días',v:0},
+          {l:'B',t:'3-6 meses',v:0},
+          {l:'C',t:'Evaluando',v:0}]}
+    ]
+  },
+  est:{
+    label:'Estate Equalization',
+    qs:[
+      {t:'¿Cuántos herederos tienes y qué edades?',h:'La complejidad sucesoria depende del número y perfil.',
+       o:[{l:'A',t:'1-2 hijos adultos con visión similar',v:0},
+          {l:'B',t:'3+ hijos con perfiles distintos',v:2},
+          {l:'C',t:'Hijos de distintos matrimonios',v:3}]},
+      {t:'¿Cuál es la naturaleza de tus activos?',h:'Activos ilíquidos no se dividen fácilmente.',
+       o:[{l:'A',t:'Mayormente líquidos: cuentas, acciones',v:0},
+          {l:'B',t:'Mixtos: empresa + algunos inmuebles',v:2},
+          {l:'C',t:'Mayormente ilíquidos: empresa + múltiples inmuebles',v:3}]},
+      {t:'¿Tienes protocolo familiar documentado?',h:'Establece reglas de gobernanza para activos compartidos.',
+       o:[{l:'A',t:'Sí, protocolo firmado y vigente',v:0},
+          {l:'B',t:'Conversado pero no firmado',v:2},
+          {l:'C',t:'No existe protocolo',v:3}]},
+      {t:'¿Hay un solo hijo activo en la empresa familiar?',h:'Concentración de control vs. equidad económica.',
+       o:[{l:'A',t:'Estructura clara con compensación a otros hijos',v:0},
+          {l:'B',t:'Sí, sin mecanismo de equilibrio',v:3},
+          {l:'C',t:'No aplica',v:1}]},
+      {t:'¿Tienes seguro de vida ecualizador?',h:'Permite igualar herencias sin vender activos productivos.',
+       o:[{l:'A',t:'Sí, seguro dimensionado para ecualización',v:0},
+          {l:'B',t:'Tengo seguro genérico sin propósito específico',v:2},
+          {l:'C',t:'No existe seguro ecualizador',v:3}]},
+      {t:'¿Existe valuación reciente de los activos principales?',h:'Sin valuación, cualquier reparto es subjetivo.',
+       o:[{l:'A',t:'Valuación profesional menos de 2 años',v:0},
+          {l:'B',t:'Valuación informal o antigua',v:2},
+          {l:'C',t:'Nunca se ha valuado formalmente',v:3}]},
+      {t:'¿Hay fideicomiso o holding familiar?',h:'Facilita la administración y transmisión.',
+       o:[{l:'A',t:'Sí, fideicomiso testamentario o holding activo',v:0},
+          {l:'B',t:'En análisis',v:2},
+          {l:'C',t:'No existe figura fiduciaria',v:3}]},
+      {t:'¿Has comunicado tu plan a tus herederos?',h:'Sorpresas post-mortem son fuente de conflicto.',
+       o:[{l:'A',t:'Sí, todos conocen el plan',v:0},
+          {l:'B',t:'Algunos conocen, otros no',v:2},
+          {l:'C',t:'Nadie conoce los detalles',v:3}]},
+      {t:'¿Has analizado el impacto fiscal de la transmisión?',h:'El ISR sucesorio puede consumir 20-40%.',
+       o:[{l:'A',t:'Sí, plan fiscal optimizado',v:0},
+          {l:'B',t:'Análisis general sin estrategia',v:2},
+          {l:'C',t:'No he considerado el tema fiscal',v:3}]},
+      {t:'¿Cuándo te gustaría tener el plan implementado?',h:'',
+       o:[{l:'A',t:'En los próximos 60 días',v:0},
+          {l:'B',t:'En 3-6 meses',v:0},
+          {l:'C',t:'Estoy evaluando',v:0}]}
+    ]
+  },
+  fam:{
+    label:'Familias en Riesgo',
+    qs:[
+      {t:'¿La vivienda familiar está protegida legalmente?',h:'Existen figuras como bien de familia o fideicomiso.',
+       o:[{l:'A',t:'Sí, protegida formalmente',v:0},
+          {l:'B',t:'No, pero es la única vivienda',v:2},
+          {l:'C',t:'Vulnerable y no es la única',v:3}]},
+      {t:'¿Tienes deudas que respalden con tu patrimonio personal?',h:'Garantías personales exponen toda la familia.',
+       o:[{l:'A',t:'No, deudas separadas del patrimonio personal',v:0},
+          {l:'B',t:'Algunas deudas con garantía personal',v:2},
+          {l:'C',t:'Mi patrimonio respalda deudas empresariales',v:3}]},
+      {t:'¿Tienes fondo de retiro protegido?',h:'Algunos fondos tienen protección legal ante embargos.',
+       o:[{l:'A',t:'Sí, en figura protegida (AFORE, IRA, 401K)',v:0},
+          {l:'B',t:'Tengo ahorros pero sin estructura especial',v:2},
+          {l:'C',t:'No tengo fondo de retiro separado',v:3}]},
+      {t:'¿Tu familia puede acceder a recursos sin ti?',h:'Una incapacidad puede bloquear cuentas a tu nombre.',
+       o:[{l:'A',t:'Sí, cuentas mancomunadas y poderes activos',v:0},
+          {l:'B',t:'Parcialmente: algunos recursos accesibles',v:2},
+          {l:'C',t:'No, todo requiere mi participación',v:3}]},
+      {t:'¿Tienes seguro de gastos médicos mayores?',h:'Una enfermedad puede consumir patrimonio en meses.',
+       o:[{l:'A',t:'Sí, cobertura amplia para toda la familia',v:0},
+          {l:'B',t:'Cobertura básica',v:2},
+          {l:'C',t:'No tengo seguro médico privado',v:3}]},
+      {t:'¿Tienes seguro de vida vigente?',h:'Red de seguridad inmediata para tu familia.',
+       o:[{l:'A',t:'Sí, monto adecuado',v:0},
+          {l:'B',t:'Monto bajo o desactualizado',v:2},
+          {l:'C',t:'No tengo seguro de vida',v:3}]},
+      {t:'¿Existe testamento actualizado?',h:'Sin testamento, los procesos pueden durar años.',
+       o:[{l:'A',t:'Sí, vigente y actualizado',v:0},
+          {l:'B',t:'Antiguo o desactualizado',v:2},
+          {l:'C',t:'No tengo testamento',v:3}]},
+      {t:'¿Cuál es tu situación matrimonial?',h:'Régimen matrimonial define protección.',
+       o:[{l:'A',t:'Casado/a con separación de bienes',v:0},
+          {l:'B',t:'Soltero/a o divorciado/a',v:1},
+          {l:'C',t:'Casado/a bajo sociedad conyugal',v:2}]},
+      {t:'¿Has consultado un especialista en protección patrimonial?',h:'',
+       o:[{l:'A',t:'Sí, tengo asesor activo',v:0},
+          {l:'B',t:'Hace tiempo, sin actualizar',v:2},
+          {l:'C',t:'Nunca',v:3}]},
+      {t:'¿Con qué urgencia quieres actuar?',h:'',
+       o:[{l:'A',t:'Próximos 30 días',v:0},
+          {l:'B',t:'3-6 meses',v:0},
+          {l:'C',t:'Evaluando',v:0}]}
+    ]
+  }
+};
+
+/* ── RECOMENDACIONES por nivel y nicho ─────── */
+const RECS = {
+  pro:{
+    ok:['Revisión anual de tu estructura patrimonial','Optimización fiscal continua','Educación financiera para tu familia'],
+    warn:['Implementar fideicomiso de protección de activos','Actualizar testamento y poder notarial','Revisar cobertura de RC profesional','Diseñar seguro de vida con estructura patrimonial'],
+    crit:['URGENTE: Constituir empresa separada de tus activos','URGENTE: Contratar seguro de RC profesional adecuado','URGENTE: Crear fideicomiso de blindaje patrimonial','URGENTE: Otorgar testamento vigente','URGENTE: Plan fiscal con especialista']
+  },
+  soc:{
+    ok:['Revisión bianual del pacto de socios','Capacitación de la siguiente generación','Optimización fiscal del exit'],
+    warn:['Formalizar pacto de socios ante notario','Contratar seguro de vida cruzado','Definir metodología de valuación','Estructurar holding societario'],
+    crit:['URGENTE: Redactar pacto de socios completo','URGENTE: Implementar seguro de vida cruzado','URGENTE: Crear holding familiar por socio','URGENTE: Definir plan de continuidad y exit','URGENTE: Separar patrimonio personal del empresarial']
+  },
+  est:{
+    ok:['Revisión anual del protocolo familiar','Planificación de comunicación con G2/G3','Educación financiera para herederos'],
+    warn:['Documentar protocolo familiar','Implementar seguro ecualizador','Hacer valuación profesional de activos','Comunicar el plan a herederos'],
+    crit:['URGENTE: Diseñar Estate Equalization completo','URGENTE: Contratar seguro de vida ecualizador','URGENTE: Constituir fideicomiso testamentario','URGENTE: Realizar valuación profesional','URGENTE: Plan fiscal sucesorio']
+  },
+  fam:{
+    ok:['Revisión anual de coberturas','Mantener fondo de emergencia','Educación financiera familiar'],
+    warn:['Activar protecciones legales de vivienda','Aumentar cobertura de gastos médicos','Crear estructura de cuentas mancomunadas','Estructurar fondo de retiro protegido'],
+    crit:['URGENTE: Proteger vivienda familiar legalmente','URGENTE: Separar deudas del patrimonio personal','URGENTE: Contratar seguro de vida y GMM','URGENTE: Otorgar testamento y poderes','URGENTE: Crear acceso de emergencia para la familia']
+  }
+};
+
+/* ──────────────────────────────────────────────────────────
+   ESTRATEGIA DE SALIDA + VENTAJAS + COSTO DE NO ACTUAR
+   Personalizado por nicho × nivel de riesgo
+   ────────────────────────────────────────────────────────── */
+const STRATEGY = {
+  pro:{
+    crit:{
+      intro:'Tu situación requiere una intervención <strong>estructural inmediata</strong>. Un solo evento adverso — una demanda de mala praxis, un divorcio sin capitulaciones, una incapacidad — puede liquidar décadas de carrera. Esta es la ruta de blindaje en cuatro fases, diseñada para profesionales con tu perfil de exposición.',
+      timeline:[
+        {n:'1',phase:'Fase 1 · Días 1-30',title:'Contención de emergencia',desc:'Antes de estructurar, neutralizamos la exposición inmediata. Esto es lo no negociable mientras se diseña la arquitectura.',actions:['Seguro de RC profesional adecuado','Testamento provisional','Poder notarial vigente','Análisis de exposición patrimonial']},
+        {n:'2',phase:'Fase 2 · Días 30-60',title:'Separación legal de actividades',desc:'Constituimos la persona moral o vehículo profesional que separa tu actividad de tu patrimonio personal. Toda factura, contrato y responsabilidad se canaliza desde la nueva estructura.',actions:['Constitución de PM o S.C.','Migración de contratos','Cuentas bancarias separadas','Planificación fiscal integrada']},
+        {n:'3',phase:'Fase 3 · Días 60-120',title:'Blindaje patrimonial fiduciario',desc:'Constituimos un fideicomiso de protección donde se aporta el patrimonio personal sensible (vivienda, inversiones). Los activos quedan fuera del alcance de demandas profesionales y procesos sucesorios prolongados.',actions:['Fideicomiso de protección','Aportación de bienes raíces','Holding personal','Capitulaciones matrimoniales']},
+        {n:'4',phase:'Fase 4 · Mes 4 en adelante',title:'Plan sucesorio + transmisión inteligente',desc:'Diseñamos cómo se transmite el patrimonio al fallecer: seguros de vida con beneficiario directo (no inventariables), fideicomiso testamentario y plan fiscal para minimizar impuestos sucesorios. Tu familia recibe lo que construiste, no lo que sobre del proceso legal.',actions:['Seguro de vida estructurado','Fideicomiso testamentario','Plan de transmisión fiscal','Revisión anual integrada']}
+      ],
+      cost:{n:'40-100%',label:'De tu patrimonio en riesgo',items:[
+        {b:'$',t:'Una demanda de mala praxis promedio en LATAM oscila entre <strong>$200K y $2M USD</strong>. Sin separación legal, todo tu patrimonio personal responde.'},
+        {b:'$',t:'En divorcio bajo sociedad conyugal, hasta el <strong>50% de los bienes</strong> adquiridos durante el matrimonio se reparten automáticamente.'},
+        {b:'$',t:'Sin testamento ni fideicomiso, el proceso sucesorio puede tardar <strong>2-5 años</strong> y consumir 15-25% del valor en honorarios.'},
+        {b:'$',t:'Sin estructura fiscal optimizada, pagas entre <strong>15% y 30% adicional</strong> en impuestos cada año — capital que no se reinvierte.'}
+      ]},
+      gain:{n:'85-95%',label:'De tu patrimonio blindado',items:[
+        {b:'✓',t:'Patrimonio personal aislado de demandas profesionales. Una mala praxis solo alcanza la cobertura del seguro y los activos de la persona moral.'},
+        {b:'✓',t:'Reducción de carga fiscal del 15-25% mediante estructura legal optimizada — capital adicional para invertir o ahorrar para retiro.'},
+        {b:'✓',t:'Transmisión a herederos en 30-90 días vs. 2-5 años de proceso sucesorio. Sin pleitos familiares, sin pérdida de valor.'},
+        {b:'✓',t:'Planificación de retiro robusta: el fideicomiso puede funcionar como vehículo de acumulación con beneficios fiscales.'}
+      ]}
+    },
+    warn:{
+      intro:'Tienes algunas piezas en su sitio, pero <strong>existen brechas críticas que un evento adverso puede aprovechar</strong>. La buena noticia: con una intervención focalizada de 60-90 días puedes pasar a un nivel de protección sólido. Esta es la ruta priorizada para tu situación.',
+      timeline:[
+        {n:'1',phase:'Fase 1 · Mes 1',title:'Diagnóstico fino y prioridades',desc:'Identificamos las 2-3 brechas más urgentes específicas a tu caso (testamento desactualizado, falta de capitulaciones, RC profesional insuficiente, etc.) y las cerramos primero.',actions:['Auditoría documental','Revisión de coberturas','Plan de cierre de brechas']},
+        {n:'2',phase:'Fase 2 · Mes 2',title:'Reforzar la estructura existente',desc:'Donde ya hay empresa pero mezcla con lo personal, creamos separación contable y operativa estricta. Donde el seguro existe pero es genérico, lo reestructuramos como instrumento patrimonial.',actions:['Separación de gastos','Seguro de vida estructurado','Fideicomiso de activos clave']},
+        {n:'3',phase:'Fase 3 · Mes 3',title:'Blindaje complementario',desc:'Activamos las protecciones legales que faltan (capitulaciones, poder notarial, fideicomiso de vivienda, plan fiscal) para llegar al estándar de bajo riesgo.',actions:['Capitulaciones matrimoniales','Poder notarial actualizado','Plan fiscal optimizado']},
+        {n:'4',phase:'Fase 4 · Trimestral',title:'Mantenimiento y revisión',desc:'Cada cambio relevante (nueva propiedad, hijo, sociedad, mudanza de jurisdicción) requiere revisar la estructura. Establecemos calendario de revisión.',actions:['Revisiones trimestrales','Actualización ante eventos','Educación financiera familiar']}
+      ],
+      cost:{n:'20-40%',label:'De tu patrimonio en riesgo',items:[
+        {b:'$',t:'Una demanda específica puede impactar entre <strong>20-40% de tu patrimonio personal</strong> según el tipo de exposición.'},
+        {b:'$',t:'Un testamento desactualizado puede provocar disputas familiares costosas: <strong>10-20% del valor</strong> en honorarios y dilaciones.'},
+        {b:'$',t:'La falta de optimización fiscal te cuesta entre <strong>$15K y $80K USD anuales</strong> según tu nivel de ingresos.'},
+        {b:'$',t:'Sin capitulaciones, en divorcio puedes perder hasta el <strong>50% de bienes adquiridos</strong> durante el matrimonio.'}
+      ]},
+      gain:{n:'70-85%',label:'De protección lograda',items:[
+        {b:'✓',t:'Cierre de las brechas identificadas en menos de 90 días con inversión proporcional al nivel de riesgo.'},
+        {b:'✓',t:'Reducción de carga fiscal anual entre <strong>$15K-50K USD</strong> en perfiles típicos.'},
+        {b:'✓',t:'Tranquilidad operativa: tus activos personales aislados de los riesgos de tu profesión.'},
+        {b:'✓',t:'Transmisión patrimonial fluida si ocurre lo inesperado.'}
+      ]}
+    },
+    ok:{
+      intro:'Tu estructura está <strong>bien consolidada</strong>. La estrategia ahora es de mantenimiento, optimización marginal y preparación generacional. La meta es que tu blindaje siga vigente cuando cambien las leyes, tus activos o tu situación familiar.',
+      timeline:[
+        {n:'1',phase:'Mes 1',title:'Auditoría de actualización',desc:'Revisamos que documentos, pólizas y estructuras estén alineados con la legislación más reciente y con tus activos actuales.',actions:['Revisión documental','Validación legal','Update fiscal']},
+        {n:'2',phase:'Mes 2',title:'Optimización fiscal avanzada',desc:'Identificamos oportunidades de eficiencia que con tu nivel actual ya no son urgentes pero sí relevantes (diferimiento, vehículos internacionales, planificación de retiro).',actions:['Análisis fiscal anual','Vehículos de retiro','Planeación internacional']},
+        {n:'3',phase:'Mes 3-6',title:'Preparación generacional',desc:'Tu estructura está lista. Ahora preparamos a tu familia para que entienda y respete la arquitectura patrimonial cuando tú no estés.',actions:['Educación financiera G2','Comunicación del plan','Documentación de procesos']},
+        {n:'4',phase:'Anual',title:'Revisión integral',desc:'Una sesión al año basta para ajustar a cambios legales, de activos o familiares.',actions:['Revisión anual','Ajustes menores','Estado de la estructura']}
+      ],
+      cost:{n:'5-15%',label:'Riesgo residual',items:[
+        {b:'$',t:'Aún en estructura sólida, los cambios legales no contemplados pueden generar exposiciones temporales.'},
+        {b:'$',t:'Sin actualización periódica, lo que hoy protege puede dejar de hacerlo en 3-5 años.'},
+        {b:'$',t:'La falta de comunicación generacional puede causar conflictos al heredar — incluso con buena estructura.'}
+      ]},
+      gain:{n:'90-95%',label:'De protección sostenida',items:[
+        {b:'✓',t:'Continuidad patrimonial garantizada con revisiones anuales preventivas.'},
+        {b:'✓',t:'Optimización fiscal continua que libera capital para inversión.'},
+        {b:'✓',t:'Tu familia preparada para administrar el patrimonio.'},
+        {b:'✓',t:'Estructura adaptable ante cambios regulatorios.'}
+      ]}
+    }
+  },
+
+  soc:{
+    crit:{
+      intro:'La situación de tu sociedad es <strong>de alta vulnerabilidad</strong>. Sin pacto formal, sin seguro cruzado, sin metodología de valuación, cualquier evento — un fallecimiento, una incapacidad, un conflicto entre socios, un divorcio — puede destruir la empresa o forzar ventas en condiciones desventajosas. La ruta de salida prioriza blindar la continuidad antes de optimizar.',
+      timeline:[
+        {n:'1',phase:'Fase 1 · Días 1-45',title:'Pacto de socios formal',desc:'Documento maestro firmado ante notario que regula: transmisión de acciones, derechos preferentes, mecanismo de valuación, escenarios de salida (fallecimiento, incapacidad, separación voluntaria, conflicto), y los derechos de los herederos.',actions:['Pacto de socios completo','Mediación entre socios','Estatutos actualizados','Cláusulas de salida']},
+        {n:'2',phase:'Fase 2 · Días 30-90',title:'Liquidez para escenarios críticos',desc:'Implementamos seguros de vida cruzados entre socios. Si un socio fallece, el seguro genera la liquidez exacta para que los demás compren su parte a los herederos al valor pactado. Sin pleitos, sin endeudamiento, sin descapitalizar la empresa.',actions:['Seguro de vida cruzado','Seguro de incapacidad','Línea de crédito de respaldo']},
+        {n:'3',phase:'Fase 3 · Días 60-180',title:'Holding por socio',desc:'Cada socio constituye su holding familiar que es titular de las acciones. Esto protege contra divorcios (las acciones no son del socio sino del holding), facilita transmisión hereditaria sin proceso sucesorio sobre acciones, y permite optimización fiscal en el exit.',actions:['Holding por socio','Capitulaciones matrimoniales','Planificación fiscal integrada']},
+        {n:'4',phase:'Fase 4 · Mes 6 en adelante',title:'Plan de salida y continuidad',desc:'Diseñamos el horizonte de exit: cuándo, cómo y a qué precio cada socio podría salir. Plus el plan de continuidad para escenarios de incapacidad temporal o muerte. Todo escrito y revisado anualmente.',actions:['Plan de exit estratégico','Protocolo de continuidad','Sucesor designado','Revisiones anuales']}
+      ],
+      cost:{n:'50-100%',label:'Del valor de la sociedad en riesgo',items:[
+        {b:'$',t:'<strong>Sin pacto de socios:</strong> el cónyuge o herederos del socio fallecido entran como socios activos. En 60% de los casos, esto fragmenta la empresa en 2-5 años.'},
+        {b:'$',t:'<strong>Sin seguro cruzado:</strong> los socios sobrevivientes tienen que descapitalizar la empresa o endeudarse para comprar las participaciones, comprometiendo el flujo operativo.'},
+        {b:'$',t:'<strong>En divorcio de un socio:</strong> el cónyuge puede reclamar 50% de las acciones, convirtiéndose en socio involuntario.'},
+        {b:'$',t:'<strong>Sin metodología de valuación:</strong> cualquier compraventa interna deriva en peritajes contradictorios y litigios de 18-36 meses.'}
+      ]},
+      gain:{n:'95-100%',label:'Continuidad asegurada',items:[
+        {b:'✓',t:'Sociedad blindada ante muerte, incapacidad, divorcio o conflicto entre socios.'},
+        {b:'✓',t:'Liquidez automática para comprar a los herederos sin descapitalizar la empresa.'},
+        {b:'✓',t:'Patrimonio personal de cada socio aislado del riesgo empresarial.'},
+        {b:'✓',t:'Plan de exit ordenado: sales cuando quieras, al valor que pactaste, con la fiscalidad optimizada.'},
+        {b:'✓',t:'Reducción de carga fiscal en exit del 15-25% según jurisdicción.'}
+      ]}
+    },
+    warn:{
+      intro:'Tienen acuerdos parciales pero <strong>insuficientes para los escenarios críticos</strong>. Lo más probable: hay pacto informal o desactualizado, falta el seguro cruzado, o no han definido la metodología de valuación. Estas brechas se cierran en 60-90 días con un proyecto focalizado.',
+      timeline:[
+        {n:'1',phase:'Mes 1',title:'Formalizar lo que ya existe',desc:'Convertir acuerdos verbales o documentos viejos en pacto de socios firmado ante notario, con cláusulas actualizadas a la legislación vigente.',actions:['Pacto formal ante notario','Estatutos actualizados','Mediación si hay desacuerdo']},
+        {n:'2',phase:'Mes 2',title:'Cubrir los escenarios faltantes',desc:'Implementar lo que falta: seguro de vida cruzado, metodología de valuación, plan de continuidad por incapacidad, restricciones de transmisión.',actions:['Seguro de vida cruzado','Fórmula de valuación','Plan de continuidad']},
+        {n:'3',phase:'Mes 3',title:'Estructura de holding (si aplica)',desc:'Si las participaciones siguen a nombre personal, evaluar migrar a holding por socio para protección ante divorcios y optimización fiscal.',actions:['Holding por socio','Capitulaciones matrimoniales']},
+        {n:'4',phase:'Trimestral',title:'Gobierno corporativo',desc:'Sesiones formales de socios documentadas, calendario de revisión del pacto y educación financiera.',actions:['Sesiones de socios','Revisión del pacto','Capacitación G2']}
+      ],
+      cost:{n:'25-50%',label:'Del valor en riesgo',items:[
+        {b:'$',t:'Un pacto desactualizado puede ser <strong>impugnado en juicio</strong> con probabilidad de éxito moderada — años de litigio.'},
+        {b:'$',t:'Sin seguro cruzado, una muerte súbita obliga a vender activos productivos para liquidar a herederos: 15-30% de pérdida de valor.'},
+        {b:'$',t:'Sin metodología clara, una compraventa interna deriva en valuaciones contradictorias y bloqueo operativo de 6-18 meses.'}
+      ]},
+      gain:{n:'80-90%',label:'De continuidad protegida',items:[
+        {b:'✓',t:'Cierre de las brechas críticas en menos de 90 días.'},
+        {b:'✓',t:'Sociedad lista para escenarios de fallecimiento, salida o conflicto sin descapitalización.'},
+        {b:'✓',t:'Plan de exit con horizonte definido y fiscalidad optimizada.'}
+      ]}
+    },
+    ok:{
+      intro:'Su sociedad tiene <strong>la arquitectura correcta</strong>. La estrategia ahora es preservación: mantener actualizada la documentación, profesionalizar el gobierno corporativo, y preparar a la siguiente generación si es relevante.',
+      timeline:[
+        {n:'1',phase:'Mes 1',title:'Auditoría documental',desc:'Validar que pacto, estatutos, seguros y holdings estén vigentes y alineados con la legislación reciente.',actions:['Auditoría legal','Validación de seguros','Update fiscal']},
+        {n:'2',phase:'Mes 2-6',title:'Profesionalización',desc:'Incorporar consejeros independientes, formalizar reportes financieros, establecer comités. La sociedad pasa de "manejada por socios" a "gobernada con estándares".',actions:['Consejo independiente','Reportes formales','Auditoría externa']},
+        {n:'3',phase:'Año 1+',title:'Preparación generacional',desc:'Si hay G2/G3, plan claro de transición: roles, responsabilidades, calendario, condiciones.',actions:['Plan de sucesión','Educación G2','Roles definidos']},
+        {n:'4',phase:'Anual',title:'Revisión integral',desc:'Sesión anual con asesor para validar que todo siga vigente.',actions:['Revisión anual','Ajustes regulatorios']}
+      ],
+      cost:{n:'5-10%',label:'Riesgo residual',items:[
+        {b:'$',t:'Cambios regulatorios o de activos pueden requerir actualizaciones que sin revisión periódica generan brechas temporales.'},
+        {b:'$',t:'La falta de gobierno corporativo formal puede limitar el valor en una venta o la entrada de inversionistas.'}
+      ]},
+      gain:{n:'90-95%',label:'Continuidad sostenida',items:[
+        {b:'✓',t:'Sociedad operando bajo estándares profesionales, lista para crecer o vender.'},
+        {b:'✓',t:'Transición generacional ordenada cuando sea momento.'},
+        {b:'✓',t:'Estructura adaptable a cambios regulatorios.'}
+      ]}
+    }
+  },
+
+  est:{
+    crit:{
+      intro:'Tu situación es la <strong>causa #1 de fragmentación de empresas familiares</strong>: múltiples herederos, activos ilíquidos (empresa, inmuebles), sin protocolo, sin seguro ecualizador. Sin acción, la transmisión generará conflicto, pérdida de valor y posiblemente la liquidación de lo que tomó toda una vida construir. La ruta de Estate Equalization en cuatro fases.',
+      timeline:[
+        {n:'1',phase:'Fase 1 · Días 1-60',title:'Diagnóstico patrimonial completo',desc:'Valuación profesional de todos los activos: empresa, inmuebles, inversiones, otros. Mapa familiar: quiénes son los herederos, qué edades, qué perfiles, quién está activo en la empresa, quién no. Sin estos datos no se puede ecualizar.',actions:['Valuación profesional','Mapa de herederos','Análisis de roles familiares']},
+        {n:'2',phase:'Fase 2 · Días 60-120',title:'Diseño del Estate Equalization',desc:'Determinamos quién recibe qué activos y cómo se compensa la diferencia. El hijo activo en la empresa la recibe. Los otros reciben inmuebles, inversiones y un seguro de vida ecualizador que iguala los valores. Cada hijo recibe lo mismo, sin vender la empresa.',actions:['Plan de distribución','Cálculo del seguro ecualizador','Plan fiscal sucesorio','Validación familiar']},
+        {n:'3',phase:'Fase 3 · Días 120-180',title:'Implementación legal',desc:'Constituimos el fideicomiso testamentario, otorgamos testamentos coordinados, contratamos el seguro ecualizador, formalizamos el protocolo familiar. Todo firmado ante notario.',actions:['Fideicomiso testamentario','Seguro de vida ecualizador','Testamentos coordinados','Protocolo familiar firmado']},
+        {n:'4',phase:'Fase 4 · Anual',title:'Comunicación y revisión',desc:'Cada año revisamos valuaciones (los activos cambian de valor, hay que reajustar los seguros), comunicamos avances a los herederos y ajustamos el plan ante eventos familiares (matrimonios, divorcios, nuevos nietos).',actions:['Revaluación anual','Reunión familiar anual','Ajustes ante eventos']}
+      ],
+      cost:{n:'30-70%',label:'Del valor patrimonial en riesgo',items:[
+        {b:'$',t:'<strong>Sin Estate Equalization:</strong> 70% de las empresas familiares se fragmentan en 2-3 generaciones. La empresa pierde valor o se liquida para repartir.'},
+        {b:'$',t:'<strong>Litigios entre hermanos:</strong> los procesos sucesorios disputados consumen 15-30% del valor en honorarios y duran 3-7 años.'},
+        {b:'$',t:'<strong>Sin plan fiscal:</strong> el ISR sucesorio puede consumir 20-40% del valor transmitido en jurisdicciones sin tratado.'},
+        {b:'$',t:'<strong>Conflicto familiar:</strong> el costo emocional es incuantificable — relaciones rotas que duran décadas.'}
+      ]},
+      gain:{n:'95-100%',label:'Patrimonio preservado y transmitido',items:[
+        {b:'✓',t:'Cada heredero recibe el mismo valor económico, sin que la empresa se venda ni la familia se endeude.'},
+        {b:'✓',t:'La empresa pasa al hijo activo, preservando 100% de su valor productivo y los empleos.'},
+        {b:'✓',t:'Reducción de impuestos sucesorios entre 25-40% mediante estructura fiduciaria correcta.'},
+        {b:'✓',t:'Transmisión en 60-120 días vs. 3-7 años de juicio sucesorio.'},
+        {b:'✓',t:'Continuidad familiar y empresarial: las próximas generaciones reciben un patrimonio gobernado, no en disputa.'}
+      ]}
+    },
+    warn:{
+      intro:'Tienen <strong>conciencia del problema</strong> pero la implementación es parcial. Lo más probable: protocolo conversado pero no firmado, seguros genéricos sin propósito de ecualización, valuación informal o antigua, comunicación incompleta a herederos. La ruta para llegar a un plan completo en 4-6 meses.',
+      timeline:[
+        {n:'1',phase:'Mes 1-2',title:'Cerrar las brechas de información',desc:'Valuación profesional formal de los activos principales. Mapeo claro de los roles e intereses de cada heredero.',actions:['Valuación profesional','Entrevistas familiares','Inventario patrimonial']},
+        {n:'2',phase:'Mes 2-3',title:'Documentar el protocolo',desc:'Convertir las conversaciones familiares en protocolo firmado por todos los miembros relevantes, con reglas claras de gobernanza, distribución y resolución de conflictos.',actions:['Protocolo familiar firmado','Reglas de gobernanza','Plan de comunicación']},
+        {n:'3',phase:'Mes 3-5',title:'Implementar la arquitectura',desc:'Fideicomiso testamentario, seguro ecualizador del monto correcto (basado en la valuación profesional), testamentos coordinados.',actions:['Fideicomiso','Seguro dimensionado','Testamentos coordinados']},
+        {n:'4',phase:'Anual',title:'Revisión y comunicación',desc:'Reunión familiar anual con asesor para revisar valuaciones, comunicar avances y ajustar.',actions:['Reunión familiar anual','Revaluación','Ajustes']}
+      ],
+      cost:{n:'15-35%',label:'Del valor en riesgo',items:[
+        {b:'$',t:'Un protocolo no firmado tiene <strong>validez limitada</strong> ante un conflicto judicial.'},
+        {b:'$',t:'Un seguro genérico (sin estar dimensionado a la valuación de la empresa) puede dejar a los herederos no-operadores con compensación insuficiente — semilla de conflicto.'},
+        {b:'$',t:'Sin valuación reciente, cualquier reparto se hace con cifras subjetivas — terreno fértil para litigios.'}
+      ]},
+      gain:{n:'85-95%',label:'De plan completo en 6 meses',items:[
+        {b:'✓',t:'Plan ecualizado, firmado, comunicado y financiado en menos de 6 meses.'},
+        {b:'✓',t:'Cada heredero conoce y acepta lo que recibirá — sin sorpresas ni resentimientos post-mortem.'},
+        {b:'✓',t:'Continuidad de la empresa familiar garantizada.'}
+      ]}
+    },
+    ok:{
+      intro:'Tienen <strong>la arquitectura correcta</strong>. La meta ahora es mantenerla viva: las valuaciones cambian, las leyes cambian, las familias cambian (matrimonios, divorcios, nietos). Una revisión anual disciplinada preserva todo lo construido.',
+      timeline:[
+        {n:'1',phase:'Anual',title:'Revaluación de activos',desc:'Los inmuebles suben, la empresa puede crecer o decrecer. El seguro ecualizador debe ajustarse para mantener la equidad.',actions:['Valuación anual','Ajuste de seguro','Update protocolo']},
+        {n:'2',phase:'Anual',title:'Reunión familiar',desc:'Comunicar avances, escuchar inquietudes, ajustar a eventos del año (matrimonios, divorcios, nuevos miembros).',actions:['Reunión anual','Documentar acuerdos','Plan de educación G3']},
+        {n:'3',phase:'Cada 3 años',title:'Revisión integral',desc:'Auditoría completa: legal, fiscal, patrimonial. Asegurar alineación con cambios regulatorios.',actions:['Auditoría triennal','Update legal','Optimización fiscal']},
+        {n:'4',phase:'Continuo',title:'Educación generacional',desc:'Preparar a G2 y G3 para administrar el patrimonio cuando llegue el momento.',actions:['Educación financiera G2','Roles operativos','Mentoría']}
+      ],
+      cost:{n:'5-12%',label:'Riesgo residual',items:[
+        {b:'$',t:'Sin revaluaciones, el seguro ecualizador puede quedar desfasado en 5-10 años, generando inequidad.'},
+        {b:'$',t:'Sin educación generacional, la siguiente generación puede no saber preservar lo recibido.'}
+      ]},
+      gain:{n:'92-98%',label:'Continuidad multigeneracional',items:[
+        {b:'✓',t:'Patrimonio preservado y transmitido a 2 y 3 generaciones siguientes.'},
+        {b:'✓',t:'Familia unida con reglas claras y sin sorpresas.'},
+        {b:'✓',t:'Empresa familiar continuando como unidad productiva.'}
+      ]}
+    }
+  },
+
+  fam:{
+    crit:{
+      intro:'Tu situación combina <strong>varias exposiciones graves al mismo tiempo</strong>: vivienda no protegida, deudas que comprometen el patrimonio personal, falta de cobertura de gastos médicos, y posible bloqueo de acceso para tu familia ante una incapacidad. La ruta de salida prioriza estabilizar la base antes de optimizar.',
+      timeline:[
+        {n:'1',phase:'Fase 1 · Días 1-30',title:'Estabilización de emergencia',desc:'Lo no negociable inmediatamente: cobertura básica de gastos médicos, seguro de vida vigente, acceso de emergencia para tu cónyuge a recursos básicos, testamento provisional.',actions:['Seguro de gastos médicos','Seguro de vida','Cuenta mancomunada','Testamento']},
+        {n:'2',phase:'Fase 2 · Días 30-90',title:'Proteger lo esencial',desc:'Activamos las protecciones legales de la vivienda familiar (bien de familia, fideicomiso o figura local), separamos las deudas que comprometen el patrimonio personal, establecemos un fondo de retiro en figura protegida.',actions:['Vivienda blindada','Reestructuración de deudas','Fondo de retiro protegido']},
+        {n:'3',phase:'Fase 3 · Días 90-180',title:'Construir red de seguridad',desc:'Estructuramos cuentas mancomunadas y poderes notariales para que la familia tenga acceso a recursos sin ti. Diseñamos el seguro de vida como instrumento de transmisión, no solo de cobertura.',actions:['Poderes notariales','Seguro de vida estructurado','Plan ante incapacidad']},
+        {n:'4',phase:'Fase 4 · Mes 6 en adelante',title:'Plan de mediano plazo',desc:'Una vez estabilizado, diseñamos plan de retiro, transmisión a hijos y revisión periódica. Pasamos de "supervivencia" a "construcción".',actions:['Plan de retiro','Plan sucesorio','Revisión semestral']}
+      ],
+      cost:{n:'60-100%',label:'Del patrimonio familiar en riesgo',items:[
+        {b:'$',t:'<strong>Una enfermedad catastrófica:</strong> sin seguro de gastos médicos mayores, los costos pueden consumir <strong>$50K-200K USD en 6-12 meses</strong>, liquidando ahorros familiares.'},
+        {b:'$',t:'<strong>Una incapacidad:</strong> sin cuentas mancomunadas ni poderes, tu familia puede no acceder a fondos durante <strong>3-12 meses</strong>, con costos legales de 5-15% del patrimonio.'},
+        {b:'$',t:'<strong>Una quiebra empresarial con garantías personales:</strong> puede arrastrar la vivienda familiar y el patrimonio personal completo.'},
+        {b:'$',t:'<strong>Sin testamento:</strong> proceso sucesorio de 2-5 años con costos del 15-25% del valor.'},
+        {b:'$',t:'<strong>Sin plan de retiro:</strong> dependencia financiera de los hijos en la tercera edad.'}
+      ]},
+      gain:{n:'80-95%',label:'Estabilidad familiar reconstruida',items:[
+        {b:'✓',t:'Vivienda familiar legalmente blindada ante embargos y reclamos.'},
+        {b:'✓',t:'Cobertura médica que protege ahorros ante eventos catastróficos.'},
+        {b:'✓',t:'Acceso de la familia a recursos en cualquier escenario.'},
+        {b:'✓',t:'Patrimonio personal aislado de riesgos empresariales.'},
+        {b:'✓',t:'Fondo de retiro protegido y plan sucesorio claro.'}
+      ]}
+    },
+    warn:{
+      intro:'Tienes <strong>algunas protecciones pero faltan piezas críticas</strong>. Lo más probable: la vivienda no está formalmente protegida aunque sea la única, hay coberturas pero sub-dimensionadas, falta plan ante incapacidad. La ruta para cerrar las brechas en 90 días.',
+      timeline:[
+        {n:'1',phase:'Mes 1',title:'Auditoría de coberturas',desc:'Revisar que los seguros existentes (vida, GMM) tengan montos adecuados al patrimonio y obligaciones familiares actuales. Identificar las 2-3 brechas más urgentes.',actions:['Revisión de seguros','Análisis de coberturas','Priorización']},
+        {n:'2',phase:'Mes 2',title:'Cerrar brechas legales',desc:'Activar protecciones de vivienda (bien de familia, etc.), otorgar testamento y poderes notariales, estructurar cuentas mancomunadas.',actions:['Vivienda protegida','Testamento','Poderes notariales']},
+        {n:'3',phase:'Mes 3',title:'Optimizar y completar',desc:'Reestructurar deudas con garantías personales, dimensionar correctamente seguros de vida y GMM, establecer fondo de retiro protegido.',actions:['Reestructura de deuda','Seguros dimensionados','Fondo de retiro']},
+        {n:'4',phase:'Semestral',title:'Revisión',desc:'Cada 6 meses: actualizar coberturas, ajustar a eventos familiares.',actions:['Revisión semestral','Ajustes ante eventos']}
+      ],
+      cost:{n:'25-50%',label:'Del patrimonio en riesgo',items:[
+        {b:'$',t:'Coberturas insuficientes pueden cubrir solo 30-60% de los costos reales en un evento catastrófico.'},
+        {b:'$',t:'Sin protección legal de la vivienda, una demanda externa puede tocar el activo más importante de la familia.'},
+        {b:'$',t:'Sin testamento actualizado, hasta el <strong>20% del valor</strong> puede consumirse en proceso sucesorio.'}
+      ]},
+      gain:{n:'80-90%',label:'De estabilidad lograda',items:[
+        {b:'✓',t:'Cierre de las brechas críticas en menos de 90 días.'},
+        {b:'✓',t:'Familia con red de seguridad activada ante eventos imprevistos.'},
+        {b:'✓',t:'Plan de retiro y transmisión definidos.'}
+      ]}
+    },
+    ok:{
+      intro:'Tu situación familiar tiene <strong>las protecciones esenciales</strong>. La estrategia ahora es optimización y preparación generacional. Mantener vigentes coberturas, actualizar documentos, preparar a la familia para administrar lo construido.',
+      timeline:[
+        {n:'1',phase:'Anual',title:'Revisión de coberturas',desc:'Validar que seguros, fondos y documentos sigan dimensionados al patrimonio y necesidades actuales.',actions:['Update de seguros','Revisión documental']},
+        {n:'2',phase:'Anual',title:'Optimización fiscal',desc:'Identificar oportunidades de eficiencia fiscal y vehículos de retiro avanzados.',actions:['Análisis fiscal','Vehículos de retiro']},
+        {n:'3',phase:'Continuo',title:'Educación familiar',desc:'Preparar a tu cónyuge e hijos para entender y administrar el patrimonio cuando sea necesario.',actions:['Educación financiera','Comunicación del plan']},
+        {n:'4',phase:'Cada 3 años',title:'Auditoría integral',desc:'Revisión completa de la estructura cada 3 años para alineación con cambios legales.',actions:['Auditoría triennal','Update legal']}
+      ],
+      cost:{n:'5-12%',label:'Riesgo residual',items:[
+        {b:'$',t:'Sin actualización periódica, las coberturas pueden quedar sub-dimensionadas frente al crecimiento del patrimonio.'},
+        {b:'$',t:'Falta de educación familiar puede dificultar la administración futura del patrimonio.'}
+      ]},
+      gain:{n:'90-95%',label:'Estabilidad sostenida',items:[
+        {b:'✓',t:'Familia con seguridad financiera de largo plazo.'},
+        {b:'✓',t:'Patrimonio creciendo y protegido simultáneamente.'},
+        {b:'✓',t:'Próxima generación preparada para preservar lo construido.'}
+      ]}
+    }
+  }
+};
+
+/* ── ESTADO DEL DIAGNÓSTICO ─── */
+let state={nicho:null,answers:[],current:0,score:0};
+
+function startDiag(nicho){
+  state={nicho:nicho,answers:[],current:0,score:0};
+  document.getElementById('diag-selector').classList.add('hidden');
+  document.getElementById('diag-active').classList.remove('hidden');
+  document.getElementById('diag-results').classList.add('hidden');
+  document.getElementById('diag-thanks').classList.add('hidden');
+  document.getElementById('diag-nicho-label').textContent=DIAG[nicho].label;
+  renderQ();
+  scrollTo2('diagnostico');
+}
+
+function renderQ(){
+  const data=DIAG[state.nicho];
+  const idx=state.current;
+  const q=data.qs[idx];
+  document.getElementById('diag-q-num').textContent=`Pregunta ${idx+1} de ${data.qs.length}`;
+  document.getElementById('diag-q-text').textContent=q.t;
+  document.getElementById('diag-q-hint').textContent=q.h||'';
+  document.getElementById('diag-prog-text').textContent=`${idx+1} / ${data.qs.length}`;
+  document.getElementById('diag-bar-fill').style.width=`${((idx+1)/data.qs.length)*100}%`;
+  
+  const opts=document.getElementById('diag-opts');
+  opts.innerHTML='';
+  q.o.forEach((opt,i)=>{
+    const div=document.createElement('div');
+    div.className='diag-opt';
+    if(state.answers[idx]===i)div.classList.add('selected');
+    div.innerHTML=`<div class="diag-opt-letter">${opt.l}</div><div class="diag-opt-text">${opt.t}</div>`;
+    div.onclick=()=>selectOpt(i);
+    opts.appendChild(div);
+  });
+  
+  document.getElementById('diag-prev').disabled=idx===0;
+  const nextBtn=document.getElementById('diag-next');
+  const hasAnswer=state.answers[idx]!==undefined;
+  nextBtn.disabled=!hasAnswer;
+  nextBtn.textContent=idx===data.qs.length-1?'Ver mis resultados →':'Siguiente pregunta →';
+}
+
+function selectOpt(i){
+  state.answers[state.current]=i;
+  renderQ();
+}
+
+function nextQ(){
+  const data=DIAG[state.nicho];
+  if(state.answers[state.current]===undefined)return;
+  if(state.current<data.qs.length-1){
+    state.current++;
+    renderQ();
+  }else{
+    showResults();
+  }
+}
+
+function prevQ(){
+  if(state.current>0){
+    state.current--;
+    renderQ();
+  }
+}
+
+function showResults(){
+  const data=DIAG[state.nicho];
+  let total=0,max=0;
+  data.qs.forEach((q,i)=>{
+    const ans=state.answers[i];
+    if(ans!==undefined){total+=q.o[ans].v;}
+    max+=Math.max(...q.o.map(o=>o.v));
+  });
+  state.score=total;
+  const pct=Math.round((1-total/max)*100); // % de protección
+  
+  let level,tag,msg;
+  if(pct>=70){
+    level='ok';tag='BAJO RIESGO';
+    msg='Tu estructura patrimonial está bien consolidada en líneas generales. Existen oportunidades de optimización y mantenimiento, pero los principales riesgos están cubiertos.';
+  }else if(pct>=40){
+    level='warn';tag='RIESGO ALTO';
+    msg='Existen brechas patrimoniales relevantes que dejan tu patrimonio expuesto a riesgos evitables. Sin acción concreta, cualquier evento adverso puede tener consecuencias graves para ti y tu familia.';
+  }else{
+    level='crit';tag='RIESGO CRÍTICO';
+    msg='Tu patrimonio se encuentra en una situación de exposición significativa. Sin acciones concretas en los próximos 60-90 días, cualquier imprevisto — demanda, divorcio, fallecimiento — puede fragmentar lo construido en años.';
+  }
+  
+  const colors={ok:'var(--ok)',warn:'var(--warn)',crit:'var(--crit)'};
+  document.getElementById('res-num').textContent=`${pct}%`;
+  document.getElementById('res-num').style.color=colors[level];
+  const tagEl=document.getElementById('res-tag');
+  tagEl.textContent=tag;
+  tagEl.className=`res-tag res-tag-${level}`;
+  document.getElementById('res-msg').textContent=msg;
+  
+  const recsList=document.getElementById('res-recs-list');
+  recsList.innerHTML='';
+  RECS[state.nicho][level].forEach((r,i)=>{
+    const div=document.createElement('div');
+    div.className='res-rec';
+    div.innerHTML=`<div class="res-rec-bullet">${i+1}</div><div class="res-rec-text">${r}</div>`;
+    recsList.appendChild(div);
+  });
+  
+  // ── Renderizar ESTRATEGIA DE SALIDA ──────────
+  const strat=STRATEGY[state.nicho][level];
+  document.getElementById('strategy-intro').innerHTML=strat.intro;
+  
+  const tlEl=document.getElementById('strategy-timeline');
+  tlEl.innerHTML='';
+  strat.timeline.forEach(t=>{
+    const item=document.createElement('div');
+    item.className='tl-item';
+    const actionsHTML=t.actions.map(a=>`<span class="tl-action">${a}</span>`).join('');
+    item.innerHTML=`
+      <div class="tl-dot">${t.n}</div>
+      <div class="tl-phase">${t.phase}</div>
+      <div class="tl-title">${t.title}</div>
+      <div class="tl-desc">${t.desc}</div>
+      <div class="tl-actions">${actionsHTML}</div>
+    `;
+    tlEl.appendChild(item);
+  });
+  
+  // ── Renderizar COSTO vs VENTAJA ──────────
+  document.getElementById('cv-cost-num').textContent=strat.cost.n;
+  document.getElementById('cv-cost-label').textContent=strat.cost.label;
+  const costList=document.getElementById('cv-cost-list');
+  costList.innerHTML='';
+  strat.cost.items.forEach(it=>{
+    const div=document.createElement('div');
+    div.className='cv-item';
+    div.innerHTML=`<span class="cv-item-bullet">${it.b}</span><span>${it.t}</span>`;
+    costList.appendChild(div);
+  });
+  
+  document.getElementById('cv-gain-num').textContent=strat.gain.n;
+  document.getElementById('cv-gain-label').textContent=strat.gain.label;
+  const gainList=document.getElementById('cv-gain-list');
+  gainList.innerHTML='';
+  strat.gain.items.forEach(it=>{
+    const div=document.createElement('div');
+    div.className='cv-item';
+    div.innerHTML=`<span class="cv-item-bullet">${it.b}</span><span>${it.t}</span>`;
+    gainList.appendChild(div);
+  });
+  
+  state.level=level;
+  state.pct=pct;
+  
+  document.getElementById('diag-active').classList.add('hidden');
+  document.getElementById('diag-results').classList.remove('hidden');
+  scrollTo2('diagnostico');
+}
+
+function restartDiag(){
+  document.getElementById('diag-results').classList.add('hidden');
+  document.getElementById('diag-thanks').classList.add('hidden');
+  document.getElementById('diag-selector').classList.remove('hidden');
+  state={nicho:null,answers:[],current:0,score:0};
+  scrollTo2('diagnostico');
+}
+
+/* ── ENVÍO DEL LEAD AL BACKEND / EMAIL ─────── */
+async function submitLead(e){
+  e.preventDefault();
+  const form=e.target;
+  const submitBtn=form.querySelector('button[type="submit"]');
+  const quiz=DIAG[state.nicho];
+  const respuestasDetalladas=quiz.qs.map((q,index)=>{
+    const answerIndex=state.answers[index];
+    const opt=q.o[answerIndex]||{};
+    return {
+      numero:index+1,
+      pregunta:q.t,
+      ayuda:q.h||'',
+      opcion:opt.l||'',
+      respuesta:opt.t||'Sin respuesta',
+      puntaje:typeof opt.v==='number'?opt.v:null
+    };
+  });
+  const data={
+    nombre:form.nombre.value,
+    email:form.email.value,
+    telefono:form.telefono.value,
+    ciudad:form.ciudad.value,
+    profesion:form.profesion.value,
+    cita:form.cita.checked,
+    nicho:quiz.label,
+    nivel:state.level,
+    proteccion:`${state.pct}%`,
+    respuestas:respuestasDetalladas,
+    timestamp:new Date().toISOString(),
+    fuente:'Landing jrcsmartfinancial.com'
+  };
+
+  if(submitBtn){
+    submitBtn.disabled=true;
+    submitBtn.dataset.originalText=submitBtn.textContent;
+    submitBtn.textContent='Enviando...';
+  }
+
+  try{
+    const response=await fetch('/api/lead',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(data)
+    });
+    const result=await response.json().catch(()=>({ok:false}));
+    if(!response.ok||!result.ok)throw new Error(result.message||'No se pudo enviar el formulario');
+
+    // Disparar evento de conversión para LinkedIn Insight Tag y Meta Pixel
+    if(window.lintrk)window.lintrk('track',{conversion_id:'XXXXXX'});
+    if(window.fbq)fbq('track','Lead');
+    if(window.gtag)gtag('event','generate_lead');
+
+    document.getElementById('diag-results').classList.add('hidden');
+    document.getElementById('diag-thanks').classList.remove('hidden');
+    scrollTo2('diagnostico');
+
+    // Auto-trigger PDF download
+    setTimeout(downloadPDF,800);
+  }catch(error){
+    console.error('Error enviando lead:',error);
+    alert('No pudimos enviar el formulario. Por favor intenta nuevamente o escríbenos directamente a jrcampos.s@gmail.com.');
+  }finally{
+    if(submitBtn){
+      submitBtn.disabled=false;
+      submitBtn.textContent=submitBtn.dataset.originalText||'Enviar y descargar mi informe PDF';
+    }
+  }
+}
+
+/* ── GENERAR PDF ─────── */
+function downloadPDF(){
+  if(!window.jspdf){alert('Cargando generador PDF...');return;}
+  const {jsPDF}=window.jspdf;
+  const doc=new jsPDF({unit:'mm',format:'a4'});
+  const W=210,H=297,M=20,CW=W-2*M;
+  const colorMap={ok:[46,107,58],warn:[168,106,27],crit:[156,42,42]};
+  const tagMap={ok:'BAJO RIESGO',warn:'RIESGO ALTO',crit:'RIESGO CRÍTICO'};
+  const c=colorMap[state.level]||[14,21,48];
+  let y=M;
+  let pageNum=1;
+  
+  // ── Helpers ──────────────
+  const addFooter=()=>{
+    doc.setFontSize(8);
+    doc.setTextColor(150,150,150);
+    doc.setFont('helvetica','normal');
+    doc.text('© Smart JRC Financial Group  ·  Documento confidencial  ·  jrcsmartfinancial.com',M,287);
+    doc.text(`Página ${pageNum}`,W-M,287,{align:'right'});
+  };
+  const newPage=()=>{
+    addFooter();
+    doc.addPage();
+    pageNum++;
+    y=M;
+  };
+  const ensure=(needed)=>{
+    if(y+needed>270){newPage();}
+  };
+  const txt=(t,x,yy,opts={})=>{
+    doc.setTextColor(...(opts.color||[14,21,48]));
+    doc.setFontSize(opts.size||10);
+    doc.setFont('helvetica',opts.bold?'bold':opts.italic?'italic':'normal');
+    const lines=doc.splitTextToSize(t,opts.width||CW);
+    doc.text(lines,x,yy);
+    return lines.length*(opts.lh||5);
+  };
+  const sectionTitle=(t)=>{
+    ensure(20);
+    y+=4;
+    doc.setDrawColor(46,122,106);
+    doc.setLineWidth(0.6);
+    doc.line(M,y-2,M+18,y-2);
+    y+=4;
+    doc.setFontSize(15);
+    doc.setFont('helvetica','bold');
+    doc.setTextColor(14,21,48);
+    doc.text(t,M,y);
+    y+=10;
+  };
+  
+  // ═══════════════════ PÁGINA 1: PORTADA + RESUMEN ═══════════════════
+  
+  // Header con barra de marca
+  doc.setFillColor(53,73,160);
+  doc.rect(0,0,W,46,'F');
+  // Acento teal
+  doc.setFillColor(46,122,106);
+  doc.rect(0,46,W,2,'F');
+  
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(24);
+  doc.setFont('helvetica','bold');
+  doc.text('Smart JRC',M,22);
+  doc.setFontSize(11);
+  doc.setFont('helvetica','normal');
+  doc.text('Financial Group',M,29);
+  doc.setFontSize(9);
+  doc.setTextColor(196,208,220);
+  doc.text('PROTECCIÓN PATRIMONIAL INTELIGENTE',W-M,22,{align:'right'});
+  doc.text('Documento Confidencial',W-M,29,{align:'right'});
+  
+  y=62;
+  
+  // Etiqueta del informe
+  doc.setFillColor(245,245,242);
+  doc.roundedRect(M,y,CW,8,2,2,'F');
+  doc.setTextColor(46,122,106);
+  doc.setFontSize(9);
+  doc.setFont('helvetica','bold');
+  doc.text('INFORME DE DIAGNÓSTICO PATRIMONIAL',M+3,y+5.5);
+  doc.setTextColor(90,97,119);
+  doc.setFont('helvetica','normal');
+  doc.text(new Date().toLocaleDateString('es-MX',{day:'2-digit',month:'long',year:'numeric'}),W-M-3,y+5.5,{align:'right'});
+  y+=18;
+  
+  // Título
+  doc.setFontSize(26);
+  doc.setFont('helvetica','bold');
+  doc.setTextColor(14,21,48);
+  doc.text('Tu radiografía',M,y);y+=10;
+  doc.setTextColor(46,122,106);
+  doc.setFont('helvetica','italic');
+  doc.text('patrimonial.',M,y);y+=14;
+  
+  // Perfil
+  doc.setFontSize(10);
+  doc.setFont('helvetica','bold');
+  doc.setTextColor(90,97,119);
+  doc.text('PERFIL ANALIZADO',M,y);y+=5;
+  doc.setFontSize(15);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(14,21,48);
+  doc.text(DIAG[state.nicho].label,M,y);y+=14;
+  
+  // Caja de score grande
+  doc.setFillColor(...c);
+  doc.roundedRect(M,y,CW,40,3,3,'F');
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(48);
+  doc.setFont('helvetica','bold');
+  doc.text(`${state.pct}%`,M+8,y+27);
+  doc.setFontSize(13);
+  doc.text(tagMap[state.level],M+62,y+18);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.text('Nivel de protección patrimonial',M+62,y+25);
+  doc.setFontSize(9);
+  doc.text('Estimado en base a tus respuestas al diagnóstico de 10 preguntas',M+62,y+32);
+  y+=50;
+  
+  // Diagnóstico narrativo
+  doc.setFontSize(11);
+  doc.setFont('helvetica','bold');
+  doc.setTextColor(14,21,48);
+  doc.text('Lectura del resultado',M,y);y+=7;
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(50,55,75);
+  doc.setFontSize(10);
+  const msg=document.getElementById('res-msg').textContent;
+  const msgLines=doc.splitTextToSize(msg,CW);
+  doc.text(msgLines,M,y);y+=msgLines.length*5+8;
+  
+  // Caja con índice del informe
+  ensure(50);
+  doc.setFillColor(238,242,255);
+  doc.roundedRect(M,y,CW,42,3,3,'F');
+  doc.setFontSize(10);
+  doc.setFont('helvetica','bold');
+  doc.setTextColor(53,73,160);
+  doc.text('CONTENIDO DE ESTE INFORME',M+5,y+8);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(14,21,48);
+  doc.setFontSize(9.5);
+  doc.text('1.  Recomendaciones prioritarias',M+5,y+16);
+  doc.text('2.  Estrategia de salida personalizada (4 fases)',M+5,y+22);
+  doc.text('3.  Costo de no actuar  ·  cifras específicas para tu perfil',M+5,y+28);
+  doc.text('4.  Ventajas de implementar el plan de protección',M+5,y+34);
+  doc.text('5.  Próximo paso: consulta confidencial gratuita',M+5,y+40);
+  y+=50;
+  
+  addFooter();
+  doc.addPage();pageNum++;y=M;
+  
+  // ═══════════════════ PÁGINA 2: RECOMENDACIONES ═══════════════════
+  
+  sectionTitle('1.  Recomendaciones prioritarias');
+  doc.setFontSize(10);
+  doc.setFont('helvetica','italic');
+  doc.setTextColor(90,97,119);
+  y+=txt('Las acciones más relevantes para tu perfil específico, ordenadas por prioridad. La numeración refleja la secuencia recomendada de implementación.',M,y,{italic:true,size:10,color:[90,97,119]});
+  y+=8;
+  
+  doc.setFont('helvetica','normal');
+  RECS[state.nicho][state.level].forEach((rec,i)=>{
+    ensure(20);
+    // Número en círculo
+    doc.setFillColor(46,122,106);
+    doc.circle(M+3,y-1,3.2,'F');
+    doc.setTextColor(255,255,255);
+    doc.setFontSize(9);
+    doc.setFont('helvetica','bold');
+    doc.text(`${i+1}`,M+3,y+0.5,{align:'center'});
+    // Texto
+    doc.setTextColor(14,21,48);
+    doc.setFont('helvetica','normal');
+    doc.setFontSize(10.5);
+    const rl=doc.splitTextToSize(rec,CW-12);
+    doc.text(rl,M+10,y);
+    y+=rl.length*5.5+5;
+  });
+  
+  y+=8;
+  
+  // ═══════════════════ ESTRATEGIA DE SALIDA ═══════════════════
+  
+  ensure(40);
+  sectionTitle('2.  Tu estrategia de salida personalizada');
+  
+  const strat=STRATEGY[state.nicho][state.level];
+  
+  // Intro de la estrategia (sin HTML)
+  const introClean=strat.intro.replace(/<\/?strong>/g,'').replace(/<[^>]+>/g,'');
+  doc.setFillColor(238,242,255);
+  const introLines=doc.splitTextToSize(introClean,CW-10);
+  const introH=introLines.length*5+10;
+  doc.roundedRect(M,y,CW,introH,2,2,'F');
+  doc.setFillColor(46,122,106);
+  doc.rect(M,y,1.5,introH,'F');
+  doc.setTextColor(50,55,75);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.text(introLines,M+5,y+6);
+  y+=introH+8;
+  
+  // Fases de la estrategia
+  strat.timeline.forEach((t,idx)=>{
+    ensure(40);
+    
+    // Indicador de fase con número
+    doc.setFillColor(46,122,106);
+    doc.roundedRect(M,y,8,8,1.5,1.5,'F');
+    doc.setTextColor(255,255,255);
+    doc.setFontSize(10);
+    doc.setFont('helvetica','bold');
+    doc.text(t.n,M+4,y+5.6,{align:'center'});
+    
+    // Phase tag
+    doc.setTextColor(46,122,106);
+    doc.setFontSize(9);
+    doc.setFont('helvetica','bold');
+    doc.text(t.phase.toUpperCase(),M+12,y+3);
+    
+    // Título de la fase
+    doc.setTextColor(14,21,48);
+    doc.setFontSize(13);
+    doc.text(t.title,M+12,y+9);
+    y+=14;
+    
+    // Descripción
+    doc.setFont('helvetica','normal');
+    doc.setFontSize(10);
+    doc.setTextColor(50,55,75);
+    const descLines=doc.splitTextToSize(t.desc,CW);
+    doc.text(descLines,M,y);
+    y+=descLines.length*5+4;
+    
+    // Acciones (chips)
+    if(t.actions && t.actions.length){
+      doc.setFontSize(8.5);
+      doc.setTextColor(90,97,119);
+      doc.setFont('helvetica','bold');
+      doc.text('ACCIONES CLAVE:',M,y);
+      y+=4;
+      doc.setFont('helvetica','normal');
+      doc.setTextColor(50,55,75);
+      const actText=t.actions.map(a=>`•  ${a}`).join('     ');
+      const actLines=doc.splitTextToSize(actText,CW);
+      doc.text(actLines,M,y);
+      y+=actLines.length*4.5;
+    }
+    
+    y+=8;
+  });
+  
+  // ═══════════════════ COSTO DE NO ACTUAR ═══════════════════
+  
+  ensure(50);
+  sectionTitle('3.  El costo de no actuar');
+  
+  doc.setFontSize(10);
+  doc.setFont('helvetica','italic');
+  doc.setTextColor(90,97,119);
+  y+=txt('Cifras estimadas con base en casos similares analizados por Smart JRC. Estos son los rangos de pérdida potencial para un perfil como el tuyo si no se implementa una estrategia de protección.',M,y,{italic:true,size:10,color:[90,97,119]});
+  y+=8;
+  
+  // Caja roja con el número grande
+  ensure(35);
+  doc.setFillColor(248,230,230);
+  doc.roundedRect(M,y,CW,30,3,3,'F');
+  doc.setFillColor(156,42,42);
+  doc.rect(M,y,2,30,'F');
+  doc.setTextColor(156,42,42);
+  doc.setFontSize(28);
+  doc.setFont('helvetica','bold');
+  doc.text(strat.cost.n,M+8,y+18);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(120,40,40);
+  doc.text(strat.cost.label.toUpperCase(),M+8,y+25);
+  y+=36;
+  
+  // Items del costo
+  strat.cost.items.forEach(it=>{
+    ensure(15);
+    const t=it.t.replace(/<\/?strong>/g,'').replace(/<[^>]+>/g,'');
+    doc.setTextColor(156,42,42);
+    doc.setFontSize(11);
+    doc.setFont('helvetica','bold');
+    doc.text('!',M+1,y);
+    doc.setTextColor(50,55,75);
+    doc.setFontSize(10);
+    doc.setFont('helvetica','normal');
+    const ln=doc.splitTextToSize(t,CW-7);
+    doc.text(ln,M+5,y);
+    y+=ln.length*5+3;
+  });
+  
+  y+=8;
+  
+  // ═══════════════════ VENTAJAS ═══════════════════
+  
+  ensure(50);
+  sectionTitle('4.  Ventajas de implementar tu plan de protección');
+  
+  doc.setFontSize(10);
+  doc.setFont('helvetica','italic');
+  doc.setTextColor(90,97,119);
+  y+=txt('Lo que ganas — y proteges — al ejecutar la estrategia de salida descrita arriba.',M,y,{italic:true,size:10,color:[90,97,119]});
+  y+=8;
+  
+  // Caja verde
+  ensure(35);
+  doc.setFillColor(232,241,234);
+  doc.roundedRect(M,y,CW,30,3,3,'F');
+  doc.setFillColor(46,107,58);
+  doc.rect(M,y,2,30,'F');
+  doc.setTextColor(46,107,58);
+  doc.setFontSize(28);
+  doc.setFont('helvetica','bold');
+  doc.text(strat.gain.n,M+8,y+18);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(46,107,58);
+  doc.text(strat.gain.label.toUpperCase(),M+8,y+25);
+  y+=36;
+  
+  // Items de la ventaja
+  strat.gain.items.forEach(it=>{
+    ensure(15);
+    const t=it.t.replace(/<\/?strong>/g,'').replace(/<[^>]+>/g,'');
+    doc.setTextColor(46,107,58);
+    doc.setFontSize(13);
+    doc.setFont('helvetica','bold');
+    doc.text('+',M+1,y);
+    doc.setTextColor(50,55,75);
+    doc.setFontSize(10);
+    doc.setFont('helvetica','normal');
+    const ln=doc.splitTextToSize(t,CW-7);
+    doc.text(ln,M+5,y);
+    y+=ln.length*5+3;
+  });
+  
+  y+=10;
+  
+  // ═══════════════════ CTA FINAL ═══════════════════
+  
+  ensure(60);
+  sectionTitle('5.  Tu próximo paso');
+  
+  // CTA destacado
+  doc.setFillColor(14,21,48);
+  doc.roundedRect(M,y,CW,50,3,3,'F');
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(15);
+  doc.setFont('helvetica','bold');
+  doc.text('Consulta confidencial gratuita',M+8,y+12);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(196,208,220);
+  doc.text('Un especialista de Smart JRC analizará estos resultados contigo, validará el',M+8,y+20);
+  doc.text('diagnóstico con preguntas adicionales y te entregará una propuesta concreta',M+8,y+25);
+  doc.text('para tu situación. Sin costo, sin compromiso, totalmente confidencial.',M+8,y+30);
+  
+  // Línea separadora
+  doc.setDrawColor(46,122,106);
+  doc.setLineWidth(0.4);
+  doc.line(M+8,y+35,M+CW-8,y+35);
+  
+  doc.setTextColor(58,154,134);
+  doc.setFontSize(9);
+  doc.setFont('helvetica','bold');
+  doc.text('CONTACTO',M+8,y+41);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(255,255,255);
+  doc.text('jrcampos.s@gmail.com   ·   jrcsmartfinancial.com',M+8,y+46);
+  y+=55;
+  
+  // Disclaimer al final
+  ensure(20);
+  doc.setFontSize(8);
+  doc.setTextColor(150,150,150);
+  doc.setFont('helvetica','italic');
+  const disc='Este informe es generado en base a las respuestas proporcionadas en el diagnóstico de auto-evaluación. Los porcentajes y cifras son estimaciones basadas en casos similares analizados por Smart JRC y no constituyen asesoría legal, fiscal o financiera vinculante. Una evaluación precisa requiere consulta personalizada con un especialista certificado.';
+  const discL=doc.splitTextToSize(disc,CW);
+  doc.text(discL,M,y);
+  
+  addFooter();
+  
+  doc.save(`Smart-JRC-Diagnostico-${state.nicho}-${Date.now()}.pdf`);
+}
+
+/* ── UTILS ─────── */
+function scrollTo2(id){
+  const el=document.getElementById(id);
+  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function openVideo(){
+  const modal=document.getElementById('video-modal');
+  const frame=document.getElementById('video-frame');
+  // 🎬 INTEGRACIÓN: Reemplazar VIDEO_ID con el ID real del video subido a YouTube/Vimeo
+  frame.src='https://www.youtube.com/embed/VIDEO_ID?autoplay=1&rel=0';
+  modal.classList.add('open');
+}
+function closeVideo(){
+  const modal=document.getElementById('video-modal');
+  document.getElementById('video-frame').src='';
+  modal.classList.remove('open');
+}
+document.getElementById('video-modal').onclick=function(e){
+  if(e.target===this)closeVideo();
+};
+
+</script>
+
+<!-- 
+═══════════════════════════════════════════════════════════════════
+  PIXELES Y TRACKING (insertar antes de cerrar body en producción)
+═══════════════════════════════════════════════════════════════════
+
+  1. LinkedIn Insight Tag:
+  <script type="text/javascript">
+    _linkedin_partner_id = "TU_PARTNER_ID";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+  </script>
+  
+  2. Meta Pixel (Facebook/Instagram):
+  <script>
+    !function(f,b,e,v,n,t,s){...}; fbq('init', 'TU_PIXEL_ID'); fbq('track','PageView');
+  </script>
+  
+  3. Google Analytics 4:
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  
+  4. Envío de leads por email:
+  Configurar variables de entorno de Cloudflare Pages para functions/api/lead.js.
+═══════════════════════════════════════════════════════════════════
+-->
+
+</body>
+</html>
