@@ -592,7 +592,7 @@ p{color:var(--ink-2)}
 }
 .blog-read{color:var(--navy);font-weight:600;display:flex;align-items:center;gap:4px}
 
-/* ─── ARTICLE PLACEHOLDER ──────────────────── */
+/* ─── ARTICLES ──────────────────── */
 .article-page{background:var(--paper)}
 .article-hero{padding:88px 0 72px;background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(242,241,236,.6));border-bottom:1px solid var(--bdr)}
 .article-back{display:inline-flex;margin-bottom:34px;color:var(--navy);font-size:14px;font-weight:600;text-decoration:none}
@@ -609,9 +609,14 @@ p{color:var(--ink-2)}
 .article-cover span{position:absolute;left:28px;bottom:22px;z-index:1;font-family:'Cormorant Garamond',serif;font-size:76px;font-style:italic;color:rgba(255,255,255,.58);line-height:1}
 .article-content{background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:48px;box-shadow:var(--shd-sm)}
 .article-content h2{font-size:32px;margin:34px 0 14px;color:var(--ink)}
+.article-content h2:first-child{margin-top:0}
+.article-content h3{font-size:24px;margin:28px 0 12px;color:var(--ink)}
 .article-content p,.article-content li{color:var(--ink-2);font-size:17px;line-height:1.78}
+.article-content p+p{margin-top:16px}
 .article-lead{font-size:20px!important;color:var(--ink)!important}
-.article-content ul{padding-left:22px;margin:14px 0 0}
+.article-content ul{padding-left:22px;margin:14px 0 20px}
+.article-content li+li{margin-top:7px}
+.article-content strong{color:var(--ink);font-weight:650}
 .article-note{margin-top:34px;padding:20px 22px;border:1px solid rgba(154,123,79,.28);border-radius:var(--r-sm);background:rgba(154,123,79,.08);color:var(--ink-2);font-size:14px;line-height:1.65}
 .article-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
 
@@ -1566,6 +1571,7 @@ p{color:var(--ink-2)}
   .article-meta span{width:100%;padding-right:0;border-right:none}
   .article-content{padding:30px 22px}
   .article-content h2{font-size:26px}
+  .article-content h3{font-size:22px}
   .article-content p,.article-content li{font-size:16px}
   .article-lead{font-size:18px!important}
   .article-actions .btn{width:100%;justify-content:center}
