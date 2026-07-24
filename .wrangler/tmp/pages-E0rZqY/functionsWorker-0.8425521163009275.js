@@ -280,7 +280,7 @@ async function onRequest(context) {
 }
 __name(onRequest, "onRequest");
 
-// ../.wrangler/tmp/pages-6BDxco/functionsRoutes-0.6218683516485696.mjs
+// ../.wrangler/tmp/pages-E0rZqY/functionsRoutes-0.5080376699714287.mjs
 var routes = [
   {
     routePath: "/api/lead",

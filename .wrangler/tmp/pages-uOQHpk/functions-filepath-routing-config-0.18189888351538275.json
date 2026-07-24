@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/lead",
+      "mountPath": "/api",
+      "method": "",
+      "module": [
+        "api/lead.js:onRequest"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}
